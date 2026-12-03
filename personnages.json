@@ -37,7 +37,13 @@
         "7 flèches"
       ],
       "familier": "Renardeau (nom à choisir)",
-      "notes": "Le renardeau peut pister, explorer, détecter certains dangers et distraire. Il conserve ses instincts et peut être fatigué, effrayé ou légèrement blessé."
+      "notes": "Le renardeau peut pister, explorer, détecter certains dangers et distraire. Il conserve ses instincts et peut être fatigué, effrayé ou légèrement blessé.",
+      "apparence": {
+        "description": "Je suis une aventurière de 12 ans, aux cheveux longs bruns et aux yeux bleus. Je porte une ceinture avec une poche pour les fléchettes et la sarbacane, des boucles d'oreilles en diamant, une robe couleur nuit avec des enluminures colorées, des collants noirs et une cape de voyage avec une capuche richement décorée. Ambiance fantasy sombre adoucie.",
+        "style": "fantasy-cartoon-3d",
+        "avatarMaitre": null,
+        "portrait": null
+      }
     },
     {
       "id": "gabin",
@@ -68,7 +74,13 @@
         "Épée de Ben (prêt temporaire, tenue en main)",
         "Couteau nain (dague)"
       ],
-      "notes": "Peut fabriquer, réparer, comprendre ou modifier des mécanismes. +1 Corps appliqué, sans PV supplémentaire."
+      "notes": "Peut fabriquer, réparer, comprendre ou modifier des mécanismes. +1 Corps appliqué, sans PV supplémentaire.",
+      "apparence": {
+        "description": "Je suis un jeune forgeron d'une quinzaine d'années, j'ai les cheveux ondulés de couleur châtain avec des mèches rouges, longs jusqu'aux épaules. J'ai les yeux vairons (vert/bleu). Je suis très musclé.",
+        "style": "fantasy-cartoon-3d",
+        "avatarMaitre": null,
+        "portrait": null
+      }
     },
     {
       "id": "yaya",
@@ -93,7 +105,13 @@
         "Herbes médicinales",
         "Petit talisman protecteur"
       ],
-      "notes": "Une évolution en réserve, à dépenser ultérieurement sans modifier rétroactivement les jets."
+      "notes": "Une évolution en réserve, à dépenser ultérieurement sans modifier rétroactivement les jets.",
+      "apparence": {
+        "description": "",
+        "style": "fantasy-cartoon-3d",
+        "avatarMaitre": null,
+        "portrait": null
+      }
     },
     {
       "id": "ben",
@@ -126,7 +144,13 @@
         "Épée (prêtée temporairement à Gabin)",
         "Petite clé en fer récupérée sur le chef gobelin"
       ],
-      "notes": "Efficace au corps à corps, en charge et en actions physiques. +1 Corps appliqué, sans PV supplémentaire."
+      "notes": "Efficace au corps à corps, en charge et en actions physiques. +1 Corps appliqué, sans PV supplémentaire.",
+      "apparence": {
+        "description": "",
+        "style": "fantasy-cartoon-3d",
+        "avatarMaitre": null,
+        "portrait": null
+      }
     }
   ],
   "notesPartie": "Finances régularisées : achats 35 PO = Ben 26 PO, Lou 3 PO, Gabin 6 PO. Gabin disposait de 7 PO d'économies supplémentaires tirées au hasard (2d6 : 1+6). Soldes actuels : Ben 0 PO, Lou 8 PO, Gabin 9 PO (2 restants + 7 économies), Yaya 11 PO. Caisse commune initiale 1 PO + butin 2 PO 18 PA - indemnisation boulanger 10 PA + vente 2 PO 2 PA = 5 PO 10 PA. Lou garde arc et 7 flèches, Gabin couteau nain; lance et sabre brisé vendus. Petite clé en fer attribuée provisoirement à Ben qui l'avait trouvée. Épée de Ben prêtée à Gabin. Gabin 9/10 PV. Aucun achat de fléchettes spéciales encore réalisé.",
