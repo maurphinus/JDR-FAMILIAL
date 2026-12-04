@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 3,
   "objects": [
     {
       "id": "epee",
@@ -7,7 +7,14 @@
       "hands": 1,
       "reference": "images/objets/references/epee.png",
       "lengthCm": null,
-      "status": "validated"
+      "status": "validated",
+      "aiName": "one-handed sword",
+      "visionName": "sword",
+      "description": "",
+      "controlePermanent": true,
+      "grip": "",
+      "correctionGrip": "",
+      "scaleHint": ""
     },
     {
       "id": "bouclier",
@@ -15,7 +22,14 @@
       "hands": 1,
       "reference": "images/objets/references/bouclier.png",
       "lengthCm": null,
-      "status": "validated"
+      "status": "validated",
+      "aiName": "round wooden shield",
+      "visionName": "shield",
+      "description": "",
+      "controlePermanent": true,
+      "grip": "",
+      "correctionGrip": "",
+      "scaleHint": ""
     },
     {
       "id": "hache",
@@ -23,7 +37,14 @@
       "hands": 2,
       "reference": "images/objets/references/hache.png",
       "lengthCm": null,
-      "status": "validated"
+      "status": "validated",
+      "aiName": "two-handed axe",
+      "visionName": "axe",
+      "description": "",
+      "controlePermanent": true,
+      "grip": "gripped with BOTH hands on the SAME handle",
+      "correctionGrip": "Both hands must grip the same single handle.",
+      "scaleHint": ""
     },
     {
       "id": "torche",
@@ -31,7 +52,14 @@
       "hands": 1,
       "reference": "images/objets/references/torche.png",
       "lengthCm": null,
-      "status": "validated"
+      "status": "validated",
+      "aiName": "burning torch",
+      "visionName": "burning torch",
+      "description": "",
+      "controlePermanent": true,
+      "grip": "",
+      "correctionGrip": "",
+      "scaleHint": ""
     },
     {
       "id": "lanterne",
@@ -39,7 +67,14 @@
       "hands": 1,
       "reference": null,
       "lengthCm": null,
-      "status": "a_produire"
+      "status": "a_produire",
+      "aiName": "medieval lantern",
+      "visionName": "lantern",
+      "description": "",
+      "controlePermanent": false,
+      "grip": "",
+      "correctionGrip": "",
+      "scaleHint": ""
     },
     {
       "id": "dague",
@@ -47,7 +82,14 @@
       "hands": 1,
       "reference": null,
       "lengthCm": null,
-      "status": "a_produire"
+      "status": "a_produire",
+      "aiName": "dagger",
+      "visionName": "dagger",
+      "description": "",
+      "controlePermanent": false,
+      "grip": "",
+      "correctionGrip": "",
+      "scaleHint": ""
     },
     {
       "id": "masse",
@@ -55,15 +97,29 @@
       "hands": 1,
       "reference": null,
       "lengthCm": null,
-      "status": "a_produire"
+      "status": "a_produire",
+      "aiName": "one-handed mace",
+      "visionName": "mace",
+      "description": "",
+      "controlePermanent": false,
+      "grip": "",
+      "correctionGrip": "",
+      "scaleHint": ""
     },
     {
       "id": "arc-court",
       "label": "Arc court",
       "hands": 2,
-      "reference": null,
-      "lengthCm": null,
-      "status": "a_produire"
+      "reference": "images/objets/references/arc-court.png",
+      "lengthCm": 90.0,
+      "status": "validated",
+      "aiName": "short wooden bow",
+      "visionName": "bow",
+      "description": "A rustic short goblin bow made from dark slightly irregular wood. Worn brown leather grip, rough cord bindings, subtle primitive carved ornaments. A single continuous curved wooden bow with one taut bowstring connecting both tips. No arrow. No quiver. Compact and functional medieval fantasy design.",
+      "controlePermanent": false,
+      "grip": "held upright at rest, with the anatomical left hand gripping the central bow handle and the right hand lightly touching the relaxed bowstring. Do not draw the string. No arrow",
+      "correctionGrip": "One hand grips the bow handle and the other lightly touches the undrawn bowstring. Keep exactly one complete bow and one bowstring.",
+      "scaleHint": "Compact short bow, approximately 90 cm long. Clearly shorter than the character's full height. Preserve the reference bow shape, curvature, wood, bindings and ornaments."
     },
     {
       "id": "arc-long",
@@ -71,7 +127,14 @@
       "hands": 2,
       "reference": null,
       "lengthCm": null,
-      "status": "a_produire"
+      "status": "a_produire",
+      "aiName": "long wooden bow",
+      "visionName": "bow",
+      "description": "",
+      "controlePermanent": false,
+      "grip": "held upright at rest, one hand gripping the bow handle and the other touching the relaxed bowstring",
+      "correctionGrip": "One hand on the handle and one on the bowstring.",
+      "scaleHint": ""
     },
     {
       "id": "arbalete",
@@ -79,7 +142,14 @@
       "hands": 2,
       "reference": null,
       "lengthCm": null,
-      "status": "a_produire"
+      "status": "a_produire",
+      "aiName": "medieval crossbow",
+      "visionName": "crossbow",
+      "description": "",
+      "controlePermanent": false,
+      "grip": "supported with both hands, one on the stock and the other beneath the fore-end",
+      "correctionGrip": "Both hands support the same single crossbow.",
+      "scaleHint": ""
     },
     {
       "id": "espadon",
@@ -87,7 +157,14 @@
       "hands": 2,
       "reference": null,
       "lengthCm": null,
-      "status": "a_produire"
+      "status": "a_produire",
+      "aiName": "greatsword",
+      "visionName": "greatsword",
+      "description": "",
+      "controlePermanent": false,
+      "grip": "held securely with both hands on the same physical object",
+      "correctionGrip": "Both hands must hold the same single object.",
+      "scaleHint": ""
     },
     {
       "id": "lance-1m",
@@ -95,7 +172,14 @@
       "hands": 1,
       "reference": null,
       "lengthCm": null,
-      "status": "a_produire"
+      "status": "a_produire",
+      "aiName": "one-handed spear",
+      "visionName": "spear",
+      "description": "",
+      "controlePermanent": false,
+      "grip": "",
+      "correctionGrip": "",
+      "scaleHint": ""
     },
     {
       "id": "lance-2m",
@@ -103,7 +187,14 @@
       "hands": 2,
       "reference": null,
       "lengthCm": null,
-      "status": "a_produire"
+      "status": "a_produire",
+      "aiName": "two-handed spear",
+      "visionName": "spear",
+      "description": "",
+      "controlePermanent": false,
+      "grip": "held securely with both hands on the same physical object",
+      "correctionGrip": "Both hands must hold the same single object.",
+      "scaleHint": ""
     },
     {
       "id": "marteau-2m",
@@ -111,7 +202,14 @@
       "hands": 2,
       "reference": null,
       "lengthCm": null,
-      "status": "a_produire"
+      "status": "a_produire",
+      "aiName": "two-handed war hammer",
+      "visionName": "hammer",
+      "description": "",
+      "controlePermanent": false,
+      "grip": "held securely with both hands on the same physical object",
+      "correctionGrip": "Both hands must hold the same single object.",
+      "scaleHint": ""
     },
     {
       "id": "marteau-renforce",
@@ -119,7 +217,14 @@
       "hands": 1,
       "reference": null,
       "lengthCm": null,
-      "status": "a_produire"
+      "status": "a_produire",
+      "aiName": "reinforced hammer",
+      "visionName": "hammer",
+      "description": "",
+      "controlePermanent": false,
+      "grip": "",
+      "correctionGrip": "",
+      "scaleHint": ""
     },
     {
       "id": "baton-magique",
@@ -127,7 +232,14 @@
       "hands": 1,
       "reference": null,
       "lengthCm": null,
-      "status": "a_produire"
+      "status": "a_produire",
+      "aiName": "magical staff",
+      "visionName": "staff",
+      "description": "",
+      "controlePermanent": false,
+      "grip": "",
+      "correctionGrip": "",
+      "scaleHint": ""
     },
     {
       "id": "sceptre",
@@ -135,7 +247,14 @@
       "hands": 1,
       "reference": null,
       "lengthCm": null,
-      "status": "a_produire"
+      "status": "a_produire",
+      "aiName": "magical scepter",
+      "visionName": "scepter",
+      "description": "",
+      "controlePermanent": false,
+      "grip": "",
+      "correctionGrip": "",
+      "scaleHint": ""
     },
     {
       "id": "fiole-soin",
@@ -143,7 +262,14 @@
       "hands": 1,
       "reference": null,
       "lengthCm": null,
-      "status": "a_produire"
+      "status": "a_produire",
+      "aiName": "healing potion vial",
+      "visionName": "potion vial",
+      "description": "",
+      "controlePermanent": false,
+      "grip": "",
+      "correctionGrip": "",
+      "scaleHint": ""
     },
     {
       "id": "grappin",
@@ -151,7 +277,14 @@
       "hands": 1,
       "reference": null,
       "lengthCm": null,
-      "status": "a_produire"
+      "status": "a_produire",
+      "aiName": "grappling hook",
+      "visionName": "grappling hook",
+      "description": "",
+      "controlePermanent": false,
+      "grip": "",
+      "correctionGrip": "",
+      "scaleHint": ""
     }
   ]
 }

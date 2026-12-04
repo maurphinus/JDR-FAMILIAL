@@ -36,5 +36,15 @@
       "status": "validated",
       "path": "images/avatars/production/ben/normal/torche-d__libre-g.png"
     }
+  },
+  "lou": {
+    "libre-D__libre-G": {
+      "status": "validated",
+      "path": "images/avatars/production/lou/normal/libre-d__libre-g.png"
+    },
+    "arc-court-2m": {
+      "status": "validated",
+      "path": "images/avatars/production/lou/normal/arc-court-2m.png"
+    }
   }
 }
