@@ -6,7 +6,13 @@
     },
     "bouclier-D__libre-G": {
       "status": "validated",
-      "path": "images/avatars/production/ben/normal/bouclier-d__libre-g.png"
+      "path": "images/avatars/production/ben/normal/bouclier-d__libre-g.png",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/ben/blesse/bouclier-d__libre-g.png",
+          "source_sha256": "c6279d99ba26a7e25d5f915b0472527458990a72778746eafa3ffbdb261b288d"
+        }
+      }
     },
     "epee-D__bouclier-G": {
       "status": "validated",
@@ -18,7 +24,13 @@
     },
     "hache-2m": {
       "status": "validated",
-      "path": "images/avatars/production/ben/normal/hache-2m.png"
+      "path": "images/avatars/production/ben/normal/hache-2m.png",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/ben/blesse/hache-2m.png",
+          "source_sha256": "ccc4c076e8f7ac44002bb88d1f2a45beb904a6a55bdb5cd2a68054facc4b4a3c"
+        }
+      }
     },
     "libre-D__bouclier-G": {
       "status": "validated",
