@@ -31,6 +31,49 @@ function avatarItem(n) {
     ) || null;
 }
 
+
+function avatarHealth(pv, pvMax) {
+    if (!Number.isFinite(pv) ||
+        !Number.isFinite(pvMax) || pvMax <= 0) {
+        return {
+            niveau: 'normal',
+            couleur: '#888888',
+            label: 'Santé inconnue'
+        };
+    }
+
+    const ratio = Math.max(0, Math.min(1, pv / pvMax));
+
+    if (ratio > 0.75)
+        return {niveau:'normal', couleur:'#22c55e', label:'Normal'};
+
+    if (ratio > 0.50)
+        return {niveau:'blesse', couleur:'#eab308', label:'Blessé'};
+
+    if (ratio > 0.25)
+        return {niveau:'tres-blesse', couleur:'#f97316', label:'Très blessé'};
+
+    return {niveau:'tres-blesse', couleur:'#dc2626', label:'Critique'};
+}
+
+function avatarHealthImage(entry, niveau) {
+    const niveaux = niveau === 'tres-blesse'
+        ? ['tres-blesse', 'blesse']
+        : niveau === 'blesse' ? ['blesse'] : [];
+
+    for (const n of niveaux) {
+        const v = entry.variantes?.[n];
+        const attendu = entry.path.replace('/normal/', '/' + n + '/');
+
+        if (v?.path === attendu &&
+            /^[a-f0-9]{64}$/.test(v.source_sha256 || '')) {
+            return {path:v.path, niveau:n};
+        }
+    }
+
+    return {path:entry.path, niveau:'normal'};
+}
+
 function avatarSection(p) {
     return '<div data-avatar-id="' + safe(p.id) + '">' +
         '<img data-avatar-preview src="./portrait-' +
@@ -115,15 +158,48 @@ function updateAvatar(panel) {
     const master = manifest['libre-D__libre-G'];
     const img = panel.querySelector('[data-avatar-preview]');
 
-    img.src = valid(entry)
-        ? './' + entry.path
-        : valid(master)
-            ? './' + master.path
-            : './portrait-' + id + '.jpg';
+
+    const p = window.avatarPeople?.[id];
+    const health = avatarHealth(p?.pv, p?.pvMax);
+
+    const messages = [];
+
+    let image = null;
+
+    if (valid(entry)) {
+        image = avatarHealthImage(entry, health.niveau);
+
+        if (image.niveau !== health.niveau) {
+            messages.push('Variante de santé à produire.');
+        }
+
+    } else if (valid(master)) {
+        image = {path:master.path, niveau:'normal'};
+
+        if (selected.length) {
+            messages.push('Avatar de cette combinaison à produire.');
+        }
+    }
+
+    const src = image
+        ? './' + image.path
+        : './portrait-' + id + '.jpg';
+
+    if (img.getAttribute('src') !== src) {
+        img.src = src;
+    }
+
+    img.style.boxShadow =
+        '0 0 5px 2px ' + health.couleur +
+        ', 0 0 18px 4px ' + health.couleur;
+
+    img.dataset.health = health.niveau;
+    img.dataset.healthImage = image?.niveau || 'portrait';
+    img.alt = 'Avatar : ' + health.label;
 
     panel.querySelector('[data-avatar-message]').textContent =
-        valid(entry) ? '' :
-        selected.length ? 'Avatar de cette combinaison à produire.' : '';
+        health.label +
+        (messages.length ? ' · ' + messages.join(' ') : '');
 }
 
 window.avatarPeople = {};
