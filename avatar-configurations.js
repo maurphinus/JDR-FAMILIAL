@@ -1,6 +1,74 @@
 // Selection des avatars pilotee par le catalogue.
 const avatarHands = new Map();
 let avatarCatalogue = [];
+// Mode de diagnostic opt-in : aucun changement de PV, d'inventaire ou de stockage.
+const avatarPreviewMode = new URLSearchParams(location.search).get('test-avatar') === '1';
+if (avatarPreviewMode) document.body.classList.add('avatar-preview-mode');
+
+function avatarValid(e) {
+    return e?.status === 'validated' &&
+        /^images\/avatars\/[a-z0-9/_-]+\.png$/.test(e.path);
+}
+
+function avatarObjectLabel(id) {
+    return avatarCatalogue.find(o => o.id === id)?.label ||
+        (id === 'libre' ? 'Main libre' : id.replace(/-/g, ' '));
+}
+
+function avatarConfigLabel(key, grouped) {
+    const hands = /^([a-z0-9-]+)-D__([a-z0-9-]+)-G$/.exec(key);
+    if (!hands) {
+        const label = avatarCatalogue.find(o => o.id === key)?.label ||
+            avatarObjectLabel(key.replace(/-2m$/, ''));
+        return label + (key.endsWith('-2m') && !label.toLowerCase().includes('deux mains') ? ' (deux mains)' : '');
+    }
+    if (hands[1] === 'libre' && hands[2] === 'libre') return 'Mains libres';
+    if (grouped) return hands.slice(1).filter(id => id !== 'libre')
+        .map(avatarObjectLabel).join(' + ');
+    return 'D : ' + avatarObjectLabel(hands[1]) + ' · G : ' + avatarObjectLabel(hands[2]);
+}
+
+function avatarVisualChoices(manifest) {
+    const unique = new Map();
+    for (const [key, entry] of Object.entries(manifest)) {
+        if (!avatarValid(entry)) continue;
+        const canon = entry.configuration_visuelle;
+        const grouped = canon && avatarValid(manifest[canon]) &&
+            manifest[canon].path === entry.path;
+        if (!unique.has(entry.path) || grouped && key === canon) {
+            unique.set(entry.path, {
+                key: grouped ? canon : key,
+                label: avatarConfigLabel(grouped ? canon : key, !!grouped)
+            });
+        }
+    }
+    return [...unique.values()].sort((a,b) =>
+        Number(b.key === 'libre-D__libre-G') - Number(a.key === 'libre-D__libre-G') ||
+        a.label.localeCompare(b.label, 'fr'));
+}
+
+function avatarTestSelection(panel, manifest) {
+    if (!avatarPreviewMode) return null;
+    const select = panel.querySelector('[data-avatar-test-config]');
+    const range = panel.querySelector('[data-avatar-test-pv]');
+    if (!select || !range) return null;
+    const choices = avatarVisualChoices(manifest);
+    const signature = JSON.stringify(choices);
+    if (select.dataset.options !== signature) {
+        const previous = select.value;
+        select.replaceChildren(...choices.map(choice => {
+            const option = document.createElement('option');
+            option.value = choice.key;
+            option.textContent = choice.label;
+            return option;
+        }));
+        if (choices.some(choice => choice.key === previous)) select.value = previous;
+        select.dataset.options = signature;
+    }
+    select.disabled = !choices.length;
+    return {entry: manifest[select.value], pv: Number(range.value)};
+}
+
 
 function avatarNorm(n) {
     return String(n ?? '')
@@ -75,6 +143,14 @@ function avatarHealthImage(entry, niveau) {
 }
 
 function avatarSection(p) {
+    const testPanel = avatarPreviewMode ?
+        '<section class="avatar-test-panel" aria-label="Test des avatars">' +
+        '<strong>Mode test avatar</strong>' +
+        '<p class="muted">Aperçu uniquement : inventaire et PV réels inchangés.</p>' +
+        '<label>Configuration publiée<select data-avatar-test-config disabled></select></label>' +
+        '<label>Vie simulée <output data-avatar-test-value>100 %</output>' +
+        '<input type="range" min="0" max="100" step="1" value="100" data-avatar-test-pv></label>' +
+        '<a href="?perso=' + encodeURIComponent(p.id) + '">Quitter le mode test</a></section>' : '';
     return '<div data-avatar-id="' + safe(p.id) + '">' +
         '<img data-avatar-preview src="./portrait-' +
         safe(p.id) + '.jpg" alt="Avatar" ' +
@@ -82,7 +158,7 @@ function avatarSection(p) {
         'max-height:460px;object-fit:contain;' +
         'border-radius:12px;margin:auto">' +
         '<p data-avatar-message class="muted" role="status"></p>' +
-        '</div>';
+        testPanel + '</div>';
 }
 
 function updateAvatar(panel) {
@@ -104,13 +180,11 @@ function updateAvatar(panel) {
 
     const manifest = window.avatarManifest?.[id] || {};
 
-    const valid = e =>
-        e?.status === 'validated' &&
-        /^images\/avatars\/[a-z0-9/_-]+\.png$/.test(e.path);
+    const test = avatarTestSelection(panel, manifest);
+    const valid = avatarValid;
+    let entry = test?.entry || null;
 
-    let entry = null;
-
-    if (known && total <= 2) {
+    if (!test && known && total <= 2) {
         const twoHanded = objects.find(o => o.hands === 2);
 
         if (twoHanded && objects.length === 1) {
@@ -160,7 +234,9 @@ function updateAvatar(panel) {
 
 
     const p = window.avatarPeople?.[id];
-    const health = avatarHealth(p?.pv, p?.pvMax);
+    const health = test ? avatarHealth(test.pv, 100) : avatarHealth(p?.pv, p?.pvMax);
+    const testValue = test && panel.querySelector('[data-avatar-test-value]');
+    if (testValue) testValue.textContent = test.pv + ' % · ' + health.label;
 
     const messages = [];
 
@@ -176,10 +252,12 @@ function updateAvatar(panel) {
     } else if (valid(master)) {
         image = {path:master.path, niveau:'normal'};
 
-        if (selected.length) {
+        if (!test && selected.length) {
             messages.push('Avatar de cette combinaison à produire.');
         }
     }
+
+    if (test && !valid(entry)) messages.push('Aucune configuration publiée.');
 
     const src = image
         ? './' + image.path
@@ -200,6 +278,16 @@ function updateAvatar(panel) {
     panel.querySelector('[data-avatar-message]').textContent =
         health.label +
         (messages.length ? ' · ' + messages.join(' ') : '');
+}
+
+if (avatarPreviewMode) {
+    const refreshTest = event => {
+        if (!event.target.matches('[data-avatar-test-config], [data-avatar-test-pv]')) return;
+        const panel = event.target.closest('[data-avatar-id]');
+        if (panel) updateAvatar(panel);
+    };
+    document.addEventListener('input', refreshTest);
+    document.addEventListener('change', refreshTest);
 }
 
 window.avatarPeople = {};
