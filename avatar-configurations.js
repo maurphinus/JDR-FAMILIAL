@@ -267,15 +267,22 @@ function updateAvatar(panel) {
         img.src = src;
     }
 
-    img.style.boxShadow =
-        '0 0 5px 2px ' + health.couleur +
-        ', 0 0 18px 4px ' + health.couleur;
+    // Les campagnes Renaissance publient des PNG avec transparence validee.
+    // drop-shadow suit leur canal alpha plutot que le cadre de l'image.
+    const displayedEntry = valid(entry) ? entry : valid(master) ? master : null;
+    const transparent = !!(image && displayedEntry?.campagne);
+    img.style.boxShadow = 'none';
+    img.style.filter = transparent
+        ? 'drop-shadow(0 0 3px ' + health.couleur + ') drop-shadow(0 0 8px ' + health.couleur + ')'
+        : 'none';
 
     img.dataset.health = health.niveau;
     img.dataset.healthImage = image?.niveau || 'portrait';
     img.alt = 'Avatar : ' + health.label;
 
-    panel.querySelector('[data-avatar-message]').textContent =
+    const message = panel.querySelector('[data-avatar-message]');
+    message.style.color = health.couleur;
+    message.textContent =
         health.label +
         (messages.length ? ' · ' + messages.join(' ') : '');
 }
