@@ -59,7 +59,8 @@
       "controlePermanent": true,
       "grip": "",
       "correctionGrip": "",
-      "scaleHint": ""
+      "scaleHint": "",
+      "usageContextuel": true
     },
     {
       "id": "lanterne",
@@ -70,11 +71,12 @@
       "status": "a_produire",
       "aiName": "medieval lantern",
       "visionName": "lantern",
-      "description": "",
+      "description": "A compact medieval adventurer's lantern, aged bronze frame, four warm amber glass panes, a round carrying ring and a small visible candle flame. Rounded readable silhouette, polished 3D cartoon fantasy craftsmanship. A single isolated object viewed at a three-quarter angle, centered on a uniform neutral background.",
       "controlePermanent": false,
-      "grip": "",
+      "grip": "held by the original top carrying ring, lantern upright",
       "correctionGrip": "",
-      "scaleHint": ""
+      "scaleHint": "Compact hand lantern, comfortably carried by one upper handle.",
+      "usageContextuel": true
     },
     {
       "id": "dague",
@@ -85,11 +87,11 @@
       "status": "a_produire",
       "aiName": "dagger",
       "visionName": "dagger",
-      "description": "",
+      "description": "A compact medieval adventurer's dagger with a broad pointed steel blade, short simple bronze crossguard, dark brown leather-wrapped grip and rounded metal pommel. Weathered but clearly maintained, polished 3D cartoon fantasy style, one isolated object centered on a uniform neutral background.",
       "controlePermanent": false,
       "grip": "",
       "correctionGrip": "",
-      "scaleHint": ""
+      "scaleHint": "Short dagger, visibly smaller than a one-handed sword."
     },
     {
       "id": "masse",
@@ -111,7 +113,7 @@
       "label": "Arc court",
       "hands": 2,
       "reference": "images/objets/references/arc-court.png",
-      "lengthCm": 90.0,
+      "lengthCm": 90,
       "status": "validated",
       "aiName": "short wooden bow",
       "visionName": "bow",
@@ -145,11 +147,11 @@
       "status": "a_produire",
       "aiName": "medieval crossbow",
       "visionName": "crossbow",
-      "description": "",
+      "description": "A compact medieval wooden crossbow with a weathered dark wood stock, curved metal bow, leather bindings, taut single bowstring and simple brass fittings. Resting configuration. Polished 3D cartoon fantasy craftsmanship. One isolated complete object, three-quarter view on a uniform neutral background.",
       "controlePermanent": false,
       "grip": "supported with both hands, one on the stock and the other beneath the fore-end",
       "correctionGrip": "Both hands support the same single crossbow.",
-      "scaleHint": ""
+      "scaleHint": "Compact crossbow supported naturally by both hands."
     },
     {
       "id": "espadon",
@@ -220,11 +222,11 @@
       "status": "a_produire",
       "aiName": "reinforced hammer",
       "visionName": "hammer",
-      "description": "",
+      "description": "A sturdy one-handed medieval reinforced war hammer, compact rectangular forged iron head with bronze reinforcing bands, worn wooden handle and dark leather grip. Balanced, readable silhouette, polished 3D cartoon fantasy craftsmanship. A single isolated object on a uniform neutral background.",
       "controlePermanent": false,
       "grip": "",
       "correctionGrip": "",
-      "scaleHint": ""
+      "scaleHint": "Compact one-handed hammer with a handle proportionate to a single hand grip."
     },
     {
       "id": "baton-magique",
@@ -235,11 +237,11 @@
       "status": "a_produire",
       "aiName": "magical staff",
       "visionName": "staff",
-      "description": "",
+      "description": "A medieval fantasy healing staff, gently curved dark wooden shaft, subtle carved leaf motifs, silver-green bindings and a luminous pale-green crystal at the top held in a bronze cage. Polished 3D cartoon fantasy style. Single complete staff centered on a uniform neutral background.",
       "controlePermanent": false,
       "grip": "",
       "correctionGrip": "",
-      "scaleHint": ""
+      "scaleHint": "Long walking staff, held at rest by one hand near the middle."
     },
     {
       "id": "sceptre",
@@ -265,11 +267,12 @@
       "status": "a_produire",
       "aiName": "healing potion vial",
       "visionName": "potion vial",
-      "description": "",
+      "description": "A small round medieval fantasy healing potion vial, clear thick glass filled with ruby-red liquid, cork stopper tied with a small brown leather cord and a simple brass collar. Polished 3D cartoon style, single isolated object on a uniform neutral background.",
       "controlePermanent": false,
-      "grip": "",
+      "grip": "held gently around the body of the small bottle",
       "correctionGrip": "",
-      "scaleHint": ""
+      "scaleHint": "Small vial sized to fit naturally in one hand.",
+      "usageContextuel": true
     },
     {
       "id": "grappin",
@@ -280,11 +283,27 @@
       "status": "a_produire",
       "aiName": "grappling hook",
       "visionName": "grappling hook",
-      "description": "",
+      "description": "A compact medieval climbing grappling hook with three curved iron prongs, weathered bronze binding ring and a short neat coil of hemp rope attached. Practical adventurer equipment, polished 3D cartoon fantasy craftsmanship. Single isolated object centered on a uniform neutral background.",
       "controlePermanent": false,
       "grip": "",
       "correctionGrip": "",
-      "scaleHint": ""
+      "scaleHint": "Compact hook with a manageable coil of rope, held in one hand.",
+      "usageContextuel": true
+    },
+    {
+      "id": "sarbacane",
+      "label": "Sarbacane",
+      "hands": 1,
+      "reference": null,
+      "lengthCm": null,
+      "status": "a_produire",
+      "aiName": "wooden blowpipe",
+      "visionName": "blowpipe",
+      "description": "A slim wooden fantasy blowpipe with a smooth hollow tube, carved wooden mouthpiece, light leather binding around the central grip and small bronze end rings. Polished 3D cartoon fantasy craftsmanship. Single complete object, diagonal three-quarter view on a uniform neutral background.",
+      "controlePermanent": false,
+      "grip": "held at rest by one hand near the middle",
+      "correctionGrip": "One hand holds the middle of the same single blowpipe.",
+      "scaleHint": "Slim portable blowpipe, clearly shorter than the character's height."
     }
   ]
 }
