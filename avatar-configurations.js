@@ -1,6 +1,42 @@
 // Selection des avatars pilotee par le catalogue.
 const avatarHands = new Map();
 let avatarCatalogue = [];
+// Accessoires contextuels : indépendants de l'inventaire et des mains sélectionnées.
+// Le catalogue pourra déclarer d'autres objets par usageContextuel: true.
+const avatarSceneDefaults = new Set(['torche', 'lanterne']);
+
+function avatarSceneEntry(manifest, oid) {
+    return [oid + '-D__libre-G', 'libre-D__' + oid + '-G']
+        .map(key => manifest[key]).find(avatarValid) || null;
+}
+
+function avatarSceneSelection(panel, manifest) {
+    if (avatarPreviewMode) return null;
+    const select = panel.querySelector('[data-avatar-scene]');
+    if (!select) return null;
+    const scenes = avatarCatalogue.filter(o =>
+        o.hands === 1 && (avatarSceneDefaults.has(o.id) || o.usageContextuel === true)
+        && /^[a-z0-9-]+$/.test(o.id));
+    const choices = scenes.map(o => ({
+        id: o.id, label: o.label, available: !!avatarSceneEntry(manifest, o.id)
+    }));
+    const signature = JSON.stringify(choices);
+    if (select.dataset.options !== signature) {
+        const previous = select.value;
+        const option = (value, label) => {
+            const node = document.createElement('option');
+            node.value = value;
+            node.textContent = label;
+            return node;
+        };
+        select.replaceChildren(option('', 'Équipement habituel'), ...choices.map(o =>
+            option(o.id, o.label + (o.available ? '' : ' (avatar à produire)'))));
+        if (choices.some(o => o.id === previous)) select.value = previous;
+        select.dataset.options = signature;
+    }
+    const selected = choices.find(o => o.id === select.value);
+    return selected ? {...selected, entry: avatarSceneEntry(manifest, selected.id)} : null;
+}
 // Mode de diagnostic opt-in : aucun changement de PV, d'inventaire ou de stockage.
 const avatarPreviewMode = new URLSearchParams(location.search).get('test-avatar') === '1';
 if (avatarPreviewMode) document.body.classList.add('avatar-preview-mode');
@@ -112,6 +148,9 @@ function avatarHealth(pv, pvMax) {
 
     const ratio = Math.max(0, Math.min(1, pv / pvMax));
 
+    if (ratio === 0)
+        return {niveau:'tres-blesse', couleur:'#a1a1aa', label:'Hors combat', ko:true};
+
     if (ratio > 0.75)
         return {niveau:'normal', couleur:'#22c55e', label:'Normal'};
 
@@ -151,6 +190,10 @@ function avatarSection(p) {
         '<label>Vie simulée <output data-avatar-test-value>100 %</output>' +
         '<input type="range" min="0" max="100" step="1" value="100" data-avatar-test-pv></label>' +
         '<a href="?perso=' + encodeURIComponent(p.id) + '">Quitter le mode test</a></section>' : '';
+    const scenePanel = avatarPreviewMode ? '' :
+        '<label class="avatar-scene-panel">Accessoire de scène' +
+        '<select data-avatar-scene><option value="">Équipement habituel</option></select>' +
+        '<small>Visuel temporaire, indépendamment de l’inventaire.</small></label>';
     return '<div data-avatar-id="' + safe(p.id) + '">' +
         '<img data-avatar-preview src="./portrait-' +
         safe(p.id) + '.jpg" alt="Avatar" ' +
@@ -158,7 +201,7 @@ function avatarSection(p) {
         'max-height:460px;object-fit:contain;' +
         'border-radius:12px;margin:auto">' +
         '<p data-avatar-message class="muted" role="status"></p>' +
-        testPanel + '</div>';
+        testPanel + scenePanel + '</div>';
 }
 
 function updateAvatar(panel) {
@@ -229,6 +272,8 @@ function updateAvatar(panel) {
         }
     }
 
+    const scene = avatarSceneSelection(panel, manifest);
+    if (scene?.entry) entry = scene.entry;
     const master = manifest['libre-D__libre-G'];
     const img = panel.querySelector('[data-avatar-preview]');
 
@@ -239,6 +284,9 @@ function updateAvatar(panel) {
     if (testValue) testValue.textContent = test.pv + ' % · ' + health.label;
 
     const messages = [];
+    if (scene) messages.push(scene.entry
+        ? 'Accessoire de scène : ' + scene.label + '.'
+        : 'Avatar de scène à produire : ' + scene.label + '.');
 
     let image = null;
 
@@ -250,7 +298,9 @@ function updateAvatar(panel) {
         }
 
     } else if (valid(master)) {
-        image = {path:master.path, niveau:'normal'};
+        image = avatarHealthImage(master, health.niveau);
+        if (image.niveau !== health.niveau)
+            messages.push('Variante de santé à produire.');
 
         if (!test && selected.length) {
             messages.push('Avatar de cette combinaison à produire.');
@@ -272,11 +322,14 @@ function updateAvatar(panel) {
     const displayedEntry = valid(entry) ? entry : valid(master) ? master : null;
     const transparent = !!(image && displayedEntry?.campagne);
     img.style.boxShadow = 'none';
-    img.style.filter = transparent
-        ? 'drop-shadow(0 0 3px ' + health.couleur + ') drop-shadow(0 0 8px ' + health.couleur + ')'
-        : 'none';
+    const filters = [];
+    if (health.ko) filters.push('grayscale(1)');
+    if (transparent) filters.push('drop-shadow(0 0 3px ' + health.couleur + ')',
+        'drop-shadow(0 0 8px ' + health.couleur + ')');
+    img.style.filter = filters.join(' ') || 'none';
 
     img.dataset.health = health.niveau;
+    img.dataset.ko = health.ko ? 'true' : 'false';
     img.dataset.healthImage = image?.niveau || 'portrait';
     img.alt = 'Avatar : ' + health.label;
 
@@ -287,15 +340,15 @@ function updateAvatar(panel) {
         (messages.length ? ' · ' + messages.join(' ') : '');
 }
 
-if (avatarPreviewMode) {
-    const refreshTest = event => {
-        if (!event.target.matches('[data-avatar-test-config], [data-avatar-test-pv]')) return;
-        const panel = event.target.closest('[data-avatar-id]');
-        if (panel) updateAvatar(panel);
-    };
-    document.addEventListener('input', refreshTest);
-    document.addEventListener('change', refreshTest);
-}
+const refreshAvatarControls = event => {
+    if (!event.target.matches(avatarPreviewMode
+        ? '[data-avatar-test-config], [data-avatar-test-pv]'
+        : '[data-avatar-scene]')) return;
+    const panel = event.target.closest('[data-avatar-id]');
+    if (panel) updateAvatar(panel);
+};
+document.addEventListener('input', refreshAvatarControls);
+document.addEventListener('change', refreshAvatarControls);
 
 window.avatarPeople = {};
 window.avatarManifest = {};
