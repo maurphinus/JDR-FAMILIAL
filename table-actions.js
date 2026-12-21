@@ -5,7 +5,7 @@ const params=new URLSearchParams(location.search), who=params.has("mj")?"mj":par
 if(![...ids,"mj"].includes(who))return;
 const key="jdr-table-token-"+who;
 let token="";try{token=sessionStorage.getItem(key)||""}catch{}
-let state=null, currentRound=null, busy=false, polling=false, recognition=null;
+let state=null, currentRound=null, busy=false, polling=false, recognition=null, generation=0;
 const panel=document.createElement("section");panel.className="section table-actions";
 const mj=who==="mj";
 panel.innerHTML='<h3>'+(mj?'🎲 Pupitre du maître du jeu':'🎲 Mon action')+'</h3>'+
@@ -57,15 +57,15 @@ function render(s){
  }
 }
 async function refresh(){
- if(!token||busy||polling)return;polling=true;
- try{render(await api("state"))}catch(e){status(e.message);q("[data-live]").hidden=true}finally{polling=false}
+ if(!token||busy||polling)return;polling=true;const g=generation;
+ try{const s=await api("state");if(g===generation)render(s)}catch(e){if(g===generation){status(e.message);q("[data-live]").hidden=true}}finally{polling=false}
 }
 async function send(route,body){
- if(busy)return;busy=true;
- try{const s=await api(route,body);busy=false;render(s)}catch(e){busy=false;status(e.message)}
+ if(busy)return;busy=true;const g=++generation;
+ try{const s=await api(route,body);if(g===generation){busy=false;render(s)}}catch(e){if(g===generation){busy=false;status(e.message)}}
 }
-q("[data-login]").onclick=()=>{token=q("[data-token]").value.trim();try{sessionStorage.setItem(key,token)}catch{}refresh()};
-q("[data-logout]").onclick=()=>{token="";state=null;currentRound=null;q("[data-token]").value="";q("[data-live]").hidden=true;try{sessionStorage.removeItem(key)}catch{}status("Déconnecté.")};
+q("[data-login]").onclick=()=>{generation++;busy=false;token=q("[data-token]").value.trim();try{sessionStorage.setItem(key,token)}catch{}refresh()};
+q("[data-logout]").onclick=()=>{generation++;busy=false;token="";state=null;currentRound=null;q("[data-token]").value="";q("[data-live]").hidden=true;try{sessionStorage.removeItem(key)}catch{}status("Déconnecté.")};
 if(mj){
  q("[data-open]").onclick=()=>send("round",{players:qa("[data-players] input:checked").map(e=>e.value),scene:q("[data-new-scene]").value,proposals:Object.fromEntries(qa("[data-proposal]").map(e=>[e.dataset.proposal,e.value.split("\n").map(x=>x.trim()).filter(Boolean)]))});
  q("[data-collect]").onclick=()=>state&&send("collect",{round:state.round});
