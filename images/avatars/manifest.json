@@ -164,7 +164,17 @@
   "lou": {
     "libre-D__libre-G": {
       "status": "validated",
-      "path": "images/avatars/production/lou/normal/libre-d__libre-g.png"
+      "path": "images/avatars/production/lou/normal/libre-d__libre-g.png",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/lou/blesse/libre-d__libre-g.png",
+          "source_sha256": "4e21f9b1eca5787e9dc5c8d8248ec096d4e42e04579e7ee29e3daaba09530c54"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/lou/tres-blesse/libre-d__libre-g.png",
+          "source_sha256": "4e21f9b1eca5787e9dc5c8d8248ec096d4e42e04579e7ee29e3daaba09530c54"
+        }
+      }
     },
     "arc-court-2m": {
       "status": "validated",
