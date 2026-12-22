@@ -168,7 +168,17 @@
     },
     "arc-court-2m": {
       "status": "validated",
-      "path": "images/avatars/production/lou/normal/arc-court-2m.png"
+      "path": "images/avatars/production/lou/normal/arc-court-2m.png",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/lou/blesse/arc-court-2m.png",
+          "source_sha256": "89edd0ba9fa5dbe62770848854d350796dab1f015607779ff256ee56bf3d69b6"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/lou/tres-blesse/arc-court-2m.png",
+          "source_sha256": "89edd0ba9fa5dbe62770848854d350796dab1f015607779ff256ee56bf3d69b6"
+        }
+      }
     }
   }
 }
