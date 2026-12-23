@@ -189,6 +189,38 @@
           "source_sha256": "89edd0ba9fa5dbe62770848854d350796dab1f015607779ff256ee56bf3d69b6"
         }
       }
+    },
+    "libre-D__torche-G": {
+      "status": "validated",
+      "path": "images/avatars/production/lou/normal/lou-extension-20261222-180133-e7ebef32-torche-d__libre-g.png",
+      "configuration_visuelle": "torche-D__libre-G",
+      "campagne": "lou-extension-20261222-180133-e7ebef32",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/lou/blesse/lou-extension-20261222-180133-e7ebef32-torche-d__libre-g.png",
+          "source_sha256": "4d61ccfb9bc52cf7aa7ea25fe355e69f8605f449724e573956cd3c24ebbb886e"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/lou/tres-blesse/lou-extension-20261222-180133-e7ebef32-torche-d__libre-g.png",
+          "source_sha256": "4d61ccfb9bc52cf7aa7ea25fe355e69f8605f449724e573956cd3c24ebbb886e"
+        }
+      }
+    },
+    "torche-D__libre-G": {
+      "status": "validated",
+      "path": "images/avatars/production/lou/normal/lou-extension-20261222-180133-e7ebef32-torche-d__libre-g.png",
+      "configuration_visuelle": "torche-D__libre-G",
+      "campagne": "lou-extension-20261222-180133-e7ebef32",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/lou/blesse/lou-extension-20261222-180133-e7ebef32-torche-d__libre-g.png",
+          "source_sha256": "4d61ccfb9bc52cf7aa7ea25fe355e69f8605f449724e573956cd3c24ebbb886e"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/lou/tres-blesse/lou-extension-20261222-180133-e7ebef32-torche-d__libre-g.png",
+          "source_sha256": "4d61ccfb9bc52cf7aa7ea25fe355e69f8605f449724e573956cd3c24ebbb886e"
+        }
+      }
     }
   }
 }
