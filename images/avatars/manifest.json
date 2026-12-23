@@ -304,5 +304,23 @@
         }
       }
     }
+  },
+  "yaya": {
+    "libre-D__libre-G": {
+      "status": "validated",
+      "path": "images/avatars/production/yaya/normal/yaya-initiale-20261223-202835-54944f14-libre-d__libre-g.png",
+      "configuration_visuelle": "libre-D__libre-G",
+      "campagne": "yaya-initiale-20261223-202835-54944f14",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/yaya/blesse/yaya-initiale-20261223-202835-54944f14-libre-d__libre-g.png",
+          "source_sha256": "93f3a72ce9dee902cbe3976e37ca5710ededd9890dbc211313b9e327c078387e"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/yaya/tres-blesse/yaya-initiale-20261223-202835-54944f14-libre-d__libre-g.png",
+          "source_sha256": "93f3a72ce9dee902cbe3976e37ca5710ededd9890dbc211313b9e327c078387e"
+        }
+      }
+    }
   }
 }
