@@ -223,6 +223,22 @@
           "source_sha256": "4d61ccfb9bc52cf7aa7ea25fe355e69f8605f449724e573956cd3c24ebbb886e"
         }
       }
+    },
+    "arbalete-2m": {
+      "status": "validated",
+      "path": "images/avatars/production/lou/normal/lou-extension-20261223-184048-26ceb611-arbalete-2m.png",
+      "configuration_visuelle": "arbalete-2m",
+      "campagne": "lou-extension-20261223-184048-26ceb611",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/lou/blesse/lou-extension-20261223-184048-26ceb611-arbalete-2m.png",
+          "source_sha256": "7fde915a3ef83d765b51a38ac2a7844ffc5e706a29595cf7b542215909aef8cf"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/lou/tres-blesse/lou-extension-20261223-184048-26ceb611-arbalete-2m.png",
+          "source_sha256": "7fde915a3ef83d765b51a38ac2a7844ffc5e706a29595cf7b542215909aef8cf"
+        }
+      }
     }
   }
 }
