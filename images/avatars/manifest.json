@@ -164,15 +164,17 @@
   "lou": {
     "libre-D__libre-G": {
       "status": "validated",
-      "path": "images/avatars/production/lou/normal/libre-d__libre-g.png",
+      "path": "images/avatars/production/lou/normal/lou-revision-20261223-183635-f865817a-libre-d__libre-g.png",
+      "configuration_visuelle": "libre-D__libre-G",
+      "campagne": "lou-revision-20261223-183635-f865817a",
       "variantes": {
         "blesse": {
-          "path": "images/avatars/production/lou/blesse/libre-d__libre-g.png",
-          "source_sha256": "4e21f9b1eca5787e9dc5c8d8248ec096d4e42e04579e7ee29e3daaba09530c54"
+          "path": "images/avatars/production/lou/blesse/lou-revision-20261223-183635-f865817a-libre-d__libre-g.png",
+          "source_sha256": "29c449ef7721d39f2553f4ff595ef61ad9fd85c3def101f2bbf1d326c599c9c0"
         },
         "tres-blesse": {
-          "path": "images/avatars/production/lou/tres-blesse/libre-d__libre-g.png",
-          "source_sha256": "4e21f9b1eca5787e9dc5c8d8248ec096d4e42e04579e7ee29e3daaba09530c54"
+          "path": "images/avatars/production/lou/tres-blesse/lou-revision-20261223-183635-f865817a-libre-d__libre-g.png",
+          "source_sha256": "29c449ef7721d39f2553f4ff595ef61ad9fd85c3def101f2bbf1d326c599c9c0"
         }
       }
     },
