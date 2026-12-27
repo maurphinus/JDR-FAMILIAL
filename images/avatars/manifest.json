@@ -356,32 +356,32 @@
     },
     "libre-D__torche-G": {
       "status": "validated",
-      "path": "images/avatars/production/yaya/normal/yaya-revision-20261227-151918-4f68bc3c-torche-d__libre-g.png",
+      "path": "images/avatars/production/yaya/normal/yaya-revision-20261227-215959-81ffae39-torche-d__libre-g.png",
       "configuration_visuelle": "torche-D__libre-G",
-      "campagne": "yaya-revision-20261227-151918-4f68bc3c",
+      "campagne": "yaya-revision-20261227-215959-81ffae39",
       "variantes": {
         "blesse": {
-          "path": "images/avatars/production/yaya/blesse/yaya-revision-20261227-151918-4f68bc3c-torche-d__libre-g.png",
+          "path": "images/avatars/production/yaya/blesse/yaya-revision-20261227-215959-81ffae39-torche-d__libre-g.png",
           "source_sha256": "521eb65904241b6cb0c3ab62b34d660ac5a86d8d1a974b1aad14a853a02a6869"
         },
         "tres-blesse": {
-          "path": "images/avatars/production/yaya/tres-blesse/yaya-revision-20261227-151918-4f68bc3c-torche-d__libre-g.png",
+          "path": "images/avatars/production/yaya/tres-blesse/yaya-revision-20261227-215959-81ffae39-torche-d__libre-g.png",
           "source_sha256": "521eb65904241b6cb0c3ab62b34d660ac5a86d8d1a974b1aad14a853a02a6869"
         }
       }
     },
     "torche-D__libre-G": {
       "status": "validated",
-      "path": "images/avatars/production/yaya/normal/yaya-revision-20261227-151918-4f68bc3c-torche-d__libre-g.png",
+      "path": "images/avatars/production/yaya/normal/yaya-revision-20261227-215959-81ffae39-torche-d__libre-g.png",
       "configuration_visuelle": "torche-D__libre-G",
-      "campagne": "yaya-revision-20261227-151918-4f68bc3c",
+      "campagne": "yaya-revision-20261227-215959-81ffae39",
       "variantes": {
         "blesse": {
-          "path": "images/avatars/production/yaya/blesse/yaya-revision-20261227-151918-4f68bc3c-torche-d__libre-g.png",
+          "path": "images/avatars/production/yaya/blesse/yaya-revision-20261227-215959-81ffae39-torche-d__libre-g.png",
           "source_sha256": "521eb65904241b6cb0c3ab62b34d660ac5a86d8d1a974b1aad14a853a02a6869"
         },
         "tres-blesse": {
-          "path": "images/avatars/production/yaya/tres-blesse/yaya-revision-20261227-151918-4f68bc3c-torche-d__libre-g.png",
+          "path": "images/avatars/production/yaya/tres-blesse/yaya-revision-20261227-215959-81ffae39-torche-d__libre-g.png",
           "source_sha256": "521eb65904241b6cb0c3ab62b34d660ac5a86d8d1a974b1aad14a853a02a6869"
         }
       }
