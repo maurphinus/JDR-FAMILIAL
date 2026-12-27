@@ -385,6 +385,38 @@
           "source_sha256": "521eb65904241b6cb0c3ab62b34d660ac5a86d8d1a974b1aad14a853a02a6869"
         }
       }
+    },
+    "lanterne-D__libre-G": {
+      "status": "validated",
+      "path": "images/avatars/production/yaya/normal/yaya-extension-20261227-103744-58594352-lanterne-d__libre-g.png",
+      "configuration_visuelle": "lanterne-D__libre-G",
+      "campagne": "yaya-extension-20261227-103744-58594352",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/yaya/blesse/yaya-extension-20261227-103744-58594352-lanterne-d__libre-g.png",
+          "source_sha256": "f735a5d86ccd3cfe06c1f2f49a0762b878d9b7073effb1a744e9e66e42490223"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/yaya/tres-blesse/yaya-extension-20261227-103744-58594352-lanterne-d__libre-g.png",
+          "source_sha256": "f735a5d86ccd3cfe06c1f2f49a0762b878d9b7073effb1a744e9e66e42490223"
+        }
+      }
+    },
+    "libre-D__lanterne-G": {
+      "status": "validated",
+      "path": "images/avatars/production/yaya/normal/yaya-extension-20261227-103744-58594352-lanterne-d__libre-g.png",
+      "configuration_visuelle": "lanterne-D__libre-G",
+      "campagne": "yaya-extension-20261227-103744-58594352",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/yaya/blesse/yaya-extension-20261227-103744-58594352-lanterne-d__libre-g.png",
+          "source_sha256": "f735a5d86ccd3cfe06c1f2f49a0762b878d9b7073effb1a744e9e66e42490223"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/yaya/tres-blesse/yaya-extension-20261227-103744-58594352-lanterne-d__libre-g.png",
+          "source_sha256": "f735a5d86ccd3cfe06c1f2f49a0762b878d9b7073effb1a744e9e66e42490223"
+        }
+      }
     }
   }
 }
