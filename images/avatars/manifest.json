@@ -321,6 +321,38 @@
           "source_sha256": "93f3a72ce9dee902cbe3976e37ca5710ededd9890dbc211313b9e327c078387e"
         }
       }
+    },
+    "baton-magique-D__libre-G": {
+      "status": "validated",
+      "path": "images/avatars/production/yaya/normal/yaya-extension-20261226-213234-411fb8a2-baton-magique-d__libre-g.png",
+      "configuration_visuelle": "baton-magique-D__libre-G",
+      "campagne": "yaya-extension-20261226-213234-411fb8a2",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/yaya/blesse/yaya-extension-20261226-213234-411fb8a2-baton-magique-d__libre-g.png",
+          "source_sha256": "1cc9ca1842d890a373ee2152a6a8ce924e6d7ae43783f78e2c655d2b3143f07e"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/yaya/tres-blesse/yaya-extension-20261226-213234-411fb8a2-baton-magique-d__libre-g.png",
+          "source_sha256": "1cc9ca1842d890a373ee2152a6a8ce924e6d7ae43783f78e2c655d2b3143f07e"
+        }
+      }
+    },
+    "libre-D__baton-magique-G": {
+      "status": "validated",
+      "path": "images/avatars/production/yaya/normal/yaya-extension-20261226-213234-411fb8a2-baton-magique-d__libre-g.png",
+      "configuration_visuelle": "baton-magique-D__libre-G",
+      "campagne": "yaya-extension-20261226-213234-411fb8a2",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/yaya/blesse/yaya-extension-20261226-213234-411fb8a2-baton-magique-d__libre-g.png",
+          "source_sha256": "1cc9ca1842d890a373ee2152a6a8ce924e6d7ae43783f78e2c655d2b3143f07e"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/yaya/tres-blesse/yaya-extension-20261226-213234-411fb8a2-baton-magique-d__libre-g.png",
+          "source_sha256": "1cc9ca1842d890a373ee2152a6a8ce924e6d7ae43783f78e2c655d2b3143f07e"
+        }
+      }
     }
   }
 }
