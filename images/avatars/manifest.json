@@ -353,6 +353,38 @@
           "source_sha256": "1cc9ca1842d890a373ee2152a6a8ce924e6d7ae43783f78e2c655d2b3143f07e"
         }
       }
+    },
+    "libre-D__torche-G": {
+      "status": "validated",
+      "path": "images/avatars/production/yaya/normal/yaya-extension-20261227-100432-7c521579-torche-d__libre-g.png",
+      "configuration_visuelle": "torche-D__libre-G",
+      "campagne": "yaya-extension-20261227-100432-7c521579",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/yaya/blesse/yaya-extension-20261227-100432-7c521579-torche-d__libre-g.png",
+          "source_sha256": "521eb65904241b6cb0c3ab62b34d660ac5a86d8d1a974b1aad14a853a02a6869"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/yaya/tres-blesse/yaya-extension-20261227-100432-7c521579-torche-d__libre-g.png",
+          "source_sha256": "521eb65904241b6cb0c3ab62b34d660ac5a86d8d1a974b1aad14a853a02a6869"
+        }
+      }
+    },
+    "torche-D__libre-G": {
+      "status": "validated",
+      "path": "images/avatars/production/yaya/normal/yaya-extension-20261227-100432-7c521579-torche-d__libre-g.png",
+      "configuration_visuelle": "torche-D__libre-G",
+      "campagne": "yaya-extension-20261227-100432-7c521579",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/yaya/blesse/yaya-extension-20261227-100432-7c521579-torche-d__libre-g.png",
+          "source_sha256": "521eb65904241b6cb0c3ab62b34d660ac5a86d8d1a974b1aad14a853a02a6869"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/yaya/tres-blesse/yaya-extension-20261227-100432-7c521579-torche-d__libre-g.png",
+          "source_sha256": "521eb65904241b6cb0c3ab62b34d660ac5a86d8d1a974b1aad14a853a02a6869"
+        }
+      }
     }
   }
 }
