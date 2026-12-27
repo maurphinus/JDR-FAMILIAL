@@ -548,16 +548,16 @@
     },
     "hache-2m": {
       "status": "validated",
-      "path": "images/avatars/production/yaya/normal/yaya-extension-20261227-150629-08673c52-hache-2m.png",
+      "path": "images/avatars/production/yaya/normal/yaya-revision-20261227-151813-4dbc2abc-hache-2m.png",
       "configuration_visuelle": "hache-2m",
-      "campagne": "yaya-extension-20261227-150629-08673c52",
+      "campagne": "yaya-revision-20261227-151813-4dbc2abc",
       "variantes": {
         "blesse": {
-          "path": "images/avatars/production/yaya/blesse/yaya-extension-20261227-150629-08673c52-hache-2m.png",
+          "path": "images/avatars/production/yaya/blesse/yaya-revision-20261227-151813-4dbc2abc-hache-2m.png",
           "source_sha256": "c77ca29aeaa8c4c57e8077fb8f43c58b4c1708a08c679aecac1d7207ac4824cc"
         },
         "tres-blesse": {
-          "path": "images/avatars/production/yaya/tres-blesse/yaya-extension-20261227-150629-08673c52-hache-2m.png",
+          "path": "images/avatars/production/yaya/tres-blesse/yaya-revision-20261227-151813-4dbc2abc-hache-2m.png",
           "source_sha256": "c77ca29aeaa8c4c57e8077fb8f43c58b4c1708a08c679aecac1d7207ac4824cc"
         }
       }
