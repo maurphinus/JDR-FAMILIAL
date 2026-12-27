@@ -513,6 +513,38 @@
           "source_sha256": "8eacb7459290334d0279dc2d425aacb110b36c3088f3ff561d887fe6fe47b75b"
         }
       }
+    },
+    "baton-magique-D__torche-G": {
+      "status": "validated",
+      "path": "images/avatars/production/yaya/normal/yaya-extension-20261227-135015-e13c2f7b-baton-magique-d__torche-g.png",
+      "configuration_visuelle": "baton-magique-D__torche-G",
+      "campagne": "yaya-extension-20261227-135015-e13c2f7b",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/yaya/blesse/yaya-extension-20261227-135015-e13c2f7b-baton-magique-d__torche-g.png",
+          "source_sha256": "8160d2790d6c33ed4f6df4a2db3212be8d196ceee8ae4b74cdea511e0c9ee0a5"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/yaya/tres-blesse/yaya-extension-20261227-135015-e13c2f7b-baton-magique-d__torche-g.png",
+          "source_sha256": "8160d2790d6c33ed4f6df4a2db3212be8d196ceee8ae4b74cdea511e0c9ee0a5"
+        }
+      }
+    },
+    "torche-D__baton-magique-G": {
+      "status": "validated",
+      "path": "images/avatars/production/yaya/normal/yaya-extension-20261227-135015-e13c2f7b-baton-magique-d__torche-g.png",
+      "configuration_visuelle": "baton-magique-D__torche-G",
+      "campagne": "yaya-extension-20261227-135015-e13c2f7b",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/yaya/blesse/yaya-extension-20261227-135015-e13c2f7b-baton-magique-d__torche-g.png",
+          "source_sha256": "8160d2790d6c33ed4f6df4a2db3212be8d196ceee8ae4b74cdea511e0c9ee0a5"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/yaya/tres-blesse/yaya-extension-20261227-135015-e13c2f7b-baton-magique-d__torche-g.png",
+          "source_sha256": "8160d2790d6c33ed4f6df4a2db3212be8d196ceee8ae4b74cdea511e0c9ee0a5"
+        }
+      }
     }
   }
 }
