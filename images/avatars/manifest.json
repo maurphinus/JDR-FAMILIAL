@@ -771,6 +771,38 @@
           "source_sha256": "d74802fb99a3bcf7a8c7b56f7fb280604a969e001c37e45d61dfbf7b2f72e092"
         }
       }
+    },
+    "lanterne-D__libre-G": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192920-6df0e431-lanterne-d__libre-g.png",
+      "configuration_visuelle": "lanterne-D__libre-G",
+      "campagne": "gabin-extension-20261228-192920-6df0e431",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192920-6df0e431-lanterne-d__libre-g.png",
+          "source_sha256": "94d0da1f827326aac00809ea0036f4638efb9378187592fdce1cead812eb3dd3"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192920-6df0e431-lanterne-d__libre-g.png",
+          "source_sha256": "94d0da1f827326aac00809ea0036f4638efb9378187592fdce1cead812eb3dd3"
+        }
+      }
+    },
+    "libre-D__lanterne-G": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192920-6df0e431-lanterne-d__libre-g.png",
+      "configuration_visuelle": "lanterne-D__libre-G",
+      "campagne": "gabin-extension-20261228-192920-6df0e431",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192920-6df0e431-lanterne-d__libre-g.png",
+          "source_sha256": "94d0da1f827326aac00809ea0036f4638efb9378187592fdce1cead812eb3dd3"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192920-6df0e431-lanterne-d__libre-g.png",
+          "source_sha256": "94d0da1f827326aac00809ea0036f4638efb9378187592fdce1cead812eb3dd3"
+        }
+      }
     }
   }
 }
