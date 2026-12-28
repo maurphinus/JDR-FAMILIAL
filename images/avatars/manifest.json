@@ -691,6 +691,22 @@
           "source_sha256": "320d4b9cb080b281244a9db7dac65c42a0689bfb83dc7e5b457cdd41b3037ebf"
         }
       }
+    },
+    "arbalete-2m": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192909-0faade2a-arbalete-2m.png",
+      "configuration_visuelle": "arbalete-2m",
+      "campagne": "gabin-extension-20261228-192909-0faade2a",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192909-0faade2a-arbalete-2m.png",
+          "source_sha256": "42f5dc944c5218f2ef229fd4566376cbaa9afe5c6616cd1b5aafaad499036879"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192909-0faade2a-arbalete-2m.png",
+          "source_sha256": "42f5dc944c5218f2ef229fd4566376cbaa9afe5c6616cd1b5aafaad499036879"
+        }
+      }
     }
   }
 }
