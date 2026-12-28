@@ -627,6 +627,38 @@
           "source_sha256": "25bd1ada5265863fb58afc374fa8f49a2fd329841a4f31d2ed16712bbd45064a"
         }
       }
+    },
+    "libre-D__marteau-renforce-G": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192902-1f195213-marteau-renforce-d__libre-g.png",
+      "configuration_visuelle": "marteau-renforce-D__libre-G",
+      "campagne": "gabin-extension-20261228-192902-1f195213",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192902-1f195213-marteau-renforce-d__libre-g.png",
+          "source_sha256": "173d15170ce9eb2b4f0bbe2da6bfd7a8b663402b75988cce9e286d88039c14fd"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192902-1f195213-marteau-renforce-d__libre-g.png",
+          "source_sha256": "173d15170ce9eb2b4f0bbe2da6bfd7a8b663402b75988cce9e286d88039c14fd"
+        }
+      }
+    },
+    "marteau-renforce-D__libre-G": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192902-1f195213-marteau-renforce-d__libre-g.png",
+      "configuration_visuelle": "marteau-renforce-D__libre-G",
+      "campagne": "gabin-extension-20261228-192902-1f195213",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192902-1f195213-marteau-renforce-d__libre-g.png",
+          "source_sha256": "173d15170ce9eb2b4f0bbe2da6bfd7a8b663402b75988cce9e286d88039c14fd"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192902-1f195213-marteau-renforce-d__libre-g.png",
+          "source_sha256": "173d15170ce9eb2b4f0bbe2da6bfd7a8b663402b75988cce9e286d88039c14fd"
+        }
+      }
     }
   }
 }
