@@ -707,6 +707,38 @@
           "source_sha256": "42f5dc944c5218f2ef229fd4566376cbaa9afe5c6616cd1b5aafaad499036879"
         }
       }
+    },
+    "bouclier-D__marteau-renforce-G": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192940-0cc2f25a-bouclier-d__marteau-renforce-g.png",
+      "configuration_visuelle": "bouclier-D__marteau-renforce-G",
+      "campagne": "gabin-extension-20261228-192940-0cc2f25a",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192940-0cc2f25a-bouclier-d__marteau-renforce-g.png",
+          "source_sha256": "5e6215f46d26dc1d19eb52eba3bdc6e01c7c2456629ea9dd576250df8fa7533e"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192940-0cc2f25a-bouclier-d__marteau-renforce-g.png",
+          "source_sha256": "5e6215f46d26dc1d19eb52eba3bdc6e01c7c2456629ea9dd576250df8fa7533e"
+        }
+      }
+    },
+    "marteau-renforce-D__bouclier-G": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192940-0cc2f25a-bouclier-d__marteau-renforce-g.png",
+      "configuration_visuelle": "bouclier-D__marteau-renforce-G",
+      "campagne": "gabin-extension-20261228-192940-0cc2f25a",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192940-0cc2f25a-bouclier-d__marteau-renforce-g.png",
+          "source_sha256": "5e6215f46d26dc1d19eb52eba3bdc6e01c7c2456629ea9dd576250df8fa7533e"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192940-0cc2f25a-bouclier-d__marteau-renforce-g.png",
+          "source_sha256": "5e6215f46d26dc1d19eb52eba3bdc6e01c7c2456629ea9dd576250df8fa7533e"
+        }
+      }
     }
   }
 }
