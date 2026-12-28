@@ -614,16 +614,16 @@
   "gabin": {
     "libre-D__libre-G": {
       "status": "validated",
-      "path": "images/avatars/production/gabin/normal/gabin-initiale-20261228-100212-58d68304-libre-d__libre-g.png",
+      "path": "images/avatars/production/gabin/normal/gabin-revision-20261228-195633-712edec1-libre-d__libre-g.png",
       "configuration_visuelle": "libre-D__libre-G",
-      "campagne": "gabin-initiale-20261228-100212-58d68304",
+      "campagne": "gabin-revision-20261228-195633-712edec1",
       "variantes": {
         "blesse": {
-          "path": "images/avatars/production/gabin/blesse/gabin-initiale-20261228-100212-58d68304-libre-d__libre-g.png",
+          "path": "images/avatars/production/gabin/blesse/gabin-revision-20261228-195633-712edec1-libre-d__libre-g.png",
           "source_sha256": "25bd1ada5265863fb58afc374fa8f49a2fd329841a4f31d2ed16712bbd45064a"
         },
         "tres-blesse": {
-          "path": "images/avatars/production/gabin/tres-blesse/gabin-initiale-20261228-100212-58d68304-libre-d__libre-g.png",
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-revision-20261228-195633-712edec1-libre-d__libre-g.png",
           "source_sha256": "25bd1ada5265863fb58afc374fa8f49a2fd329841a4f31d2ed16712bbd45064a"
         }
       }
