@@ -593,6 +593,22 @@
           "source_sha256": "c77ca29aeaa8c4c57e8077fb8f43c58b4c1708a08c679aecac1d7207ac4824cc"
         }
       }
+    },
+    "arbalete-2m": {
+      "status": "validated",
+      "path": "images/avatars/production/yaya/normal/yaya-extension-20261228-095222-c212c2f9-arbalete-2m.png",
+      "configuration_visuelle": "arbalete-2m",
+      "campagne": "yaya-extension-20261228-095222-c212c2f9",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/yaya/blesse/yaya-extension-20261228-095222-c212c2f9-arbalete-2m.png",
+          "source_sha256": "63fbf9fcab187168dc22dd3f8a5270826ce71ca82a49a163e32907d45143926e"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/yaya/tres-blesse/yaya-extension-20261228-095222-c212c2f9-arbalete-2m.png",
+          "source_sha256": "63fbf9fcab187168dc22dd3f8a5270826ce71ca82a49a163e32907d45143926e"
+        }
+      }
     }
   }
 }
