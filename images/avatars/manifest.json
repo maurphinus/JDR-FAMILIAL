@@ -659,6 +659,38 @@
           "source_sha256": "173d15170ce9eb2b4f0bbe2da6bfd7a8b663402b75988cce9e286d88039c14fd"
         }
       }
+    },
+    "libre-D__torche-G": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192915-8e96921e-torche-d__libre-g.png",
+      "configuration_visuelle": "torche-D__libre-G",
+      "campagne": "gabin-extension-20261228-192915-8e96921e",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192915-8e96921e-torche-d__libre-g.png",
+          "source_sha256": "320d4b9cb080b281244a9db7dac65c42a0689bfb83dc7e5b457cdd41b3037ebf"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192915-8e96921e-torche-d__libre-g.png",
+          "source_sha256": "320d4b9cb080b281244a9db7dac65c42a0689bfb83dc7e5b457cdd41b3037ebf"
+        }
+      }
+    },
+    "torche-D__libre-G": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192915-8e96921e-torche-d__libre-g.png",
+      "configuration_visuelle": "torche-D__libre-G",
+      "campagne": "gabin-extension-20261228-192915-8e96921e",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192915-8e96921e-torche-d__libre-g.png",
+          "source_sha256": "320d4b9cb080b281244a9db7dac65c42a0689bfb83dc7e5b457cdd41b3037ebf"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192915-8e96921e-torche-d__libre-g.png",
+          "source_sha256": "320d4b9cb080b281244a9db7dac65c42a0689bfb83dc7e5b457cdd41b3037ebf"
+        }
+      }
     }
   }
 }
