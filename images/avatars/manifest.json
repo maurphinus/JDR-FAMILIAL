@@ -803,6 +803,22 @@
           "source_sha256": "94d0da1f827326aac00809ea0036f4638efb9378187592fdce1cead812eb3dd3"
         }
       }
+    },
+    "hache-2m": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192924-2bada117-hache-2m.png",
+      "configuration_visuelle": "hache-2m",
+      "campagne": "gabin-extension-20261228-192924-2bada117",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192924-2bada117-hache-2m.png",
+          "source_sha256": "b67856d8df444ab58b2ed2678852cf2740401028c0efdb05f101090ac16bc21f"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192924-2bada117-hache-2m.png",
+          "source_sha256": "b67856d8df444ab58b2ed2678852cf2740401028c0efdb05f101090ac16bc21f"
+        }
+      }
     }
   }
 }
