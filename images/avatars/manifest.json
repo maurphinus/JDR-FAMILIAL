@@ -303,6 +303,38 @@
           "source_sha256": "93a2be8106fd385180c17dba26fb025b3c174644bf83b66882ad4d7e76a1079d"
         }
       }
+    },
+    "dague-D__libre-G": {
+      "status": "validated",
+      "path": "images/avatars/production/lou/normal/lou-extension-20261223-195538-c4e1b958-dague-d__libre-g.png",
+      "configuration_visuelle": "dague-D__libre-G",
+      "campagne": "lou-extension-20261223-195538-c4e1b958",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/lou/blesse/lou-extension-20261223-195538-c4e1b958-dague-d__libre-g.png",
+          "source_sha256": "86af5499e89ef89ccee587e68f3e7c0d8ff1a4b6d319427f043a4289aea076b0"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/lou/tres-blesse/lou-extension-20261223-195538-c4e1b958-dague-d__libre-g.png",
+          "source_sha256": "86af5499e89ef89ccee587e68f3e7c0d8ff1a4b6d319427f043a4289aea076b0"
+        }
+      }
+    },
+    "libre-D__dague-G": {
+      "status": "validated",
+      "path": "images/avatars/production/lou/normal/lou-extension-20261223-195538-c4e1b958-dague-d__libre-g.png",
+      "configuration_visuelle": "dague-D__libre-G",
+      "campagne": "lou-extension-20261223-195538-c4e1b958",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/lou/blesse/lou-extension-20261223-195538-c4e1b958-dague-d__libre-g.png",
+          "source_sha256": "86af5499e89ef89ccee587e68f3e7c0d8ff1a4b6d319427f043a4289aea076b0"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/lou/tres-blesse/lou-extension-20261223-195538-c4e1b958-dague-d__libre-g.png",
+          "source_sha256": "86af5499e89ef89ccee587e68f3e7c0d8ff1a4b6d319427f043a4289aea076b0"
+        }
+      }
     }
   },
   "yaya": {
