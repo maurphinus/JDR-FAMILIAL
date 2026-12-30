@@ -452,33 +452,33 @@
     },
     "dague-D__libre-G": {
       "status": "validated",
-      "path": "images/avatars/production/yaya/normal/yaya-extension-20261227-123035-96b3b395-dague-d__libre-g.png",
+      "path": "images/avatars/production/yaya/normal/yaya-revision-20261230-175618-a39273a8-dague-d__libre-g.png",
       "configuration_visuelle": "dague-D__libre-G",
-      "campagne": "yaya-extension-20261227-123035-96b3b395",
+      "campagne": "yaya-revision-20261230-175618-a39273a8",
       "variantes": {
         "blesse": {
-          "path": "images/avatars/production/yaya/blesse/yaya-extension-20261227-123035-96b3b395-dague-d__libre-g.png",
-          "source_sha256": "0341e51299c360f729a4e6824de0ee9a76d19c1c33eb98d9aecb119861fa95ab"
+          "path": "images/avatars/production/yaya/blesse/yaya-revision-20261230-175618-a39273a8-dague-d__libre-g.png",
+          "source_sha256": "2c7b900430009dd61f4b6a4df550eab99bf717aa02064b7971d7ec3a4364d1e6"
         },
         "tres-blesse": {
-          "path": "images/avatars/production/yaya/tres-blesse/yaya-extension-20261227-123035-96b3b395-dague-d__libre-g.png",
-          "source_sha256": "0341e51299c360f729a4e6824de0ee9a76d19c1c33eb98d9aecb119861fa95ab"
+          "path": "images/avatars/production/yaya/tres-blesse/yaya-revision-20261230-175618-a39273a8-dague-d__libre-g.png",
+          "source_sha256": "2c7b900430009dd61f4b6a4df550eab99bf717aa02064b7971d7ec3a4364d1e6"
         }
       }
     },
     "libre-D__dague-G": {
       "status": "validated",
-      "path": "images/avatars/production/yaya/normal/yaya-extension-20261227-123035-96b3b395-dague-d__libre-g.png",
+      "path": "images/avatars/production/yaya/normal/yaya-revision-20261230-175618-a39273a8-dague-d__libre-g.png",
       "configuration_visuelle": "dague-D__libre-G",
-      "campagne": "yaya-extension-20261227-123035-96b3b395",
+      "campagne": "yaya-revision-20261230-175618-a39273a8",
       "variantes": {
         "blesse": {
-          "path": "images/avatars/production/yaya/blesse/yaya-extension-20261227-123035-96b3b395-dague-d__libre-g.png",
-          "source_sha256": "0341e51299c360f729a4e6824de0ee9a76d19c1c33eb98d9aecb119861fa95ab"
+          "path": "images/avatars/production/yaya/blesse/yaya-revision-20261230-175618-a39273a8-dague-d__libre-g.png",
+          "source_sha256": "2c7b900430009dd61f4b6a4df550eab99bf717aa02064b7971d7ec3a4364d1e6"
         },
         "tres-blesse": {
-          "path": "images/avatars/production/yaya/tres-blesse/yaya-extension-20261227-123035-96b3b395-dague-d__libre-g.png",
-          "source_sha256": "0341e51299c360f729a4e6824de0ee9a76d19c1c33eb98d9aecb119861fa95ab"
+          "path": "images/avatars/production/yaya/tres-blesse/yaya-revision-20261230-175618-a39273a8-dague-d__libre-g.png",
+          "source_sha256": "2c7b900430009dd61f4b6a4df550eab99bf717aa02064b7971d7ec3a4364d1e6"
         }
       }
     },
