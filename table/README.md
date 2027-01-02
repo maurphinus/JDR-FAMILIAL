@@ -70,19 +70,75 @@ Un scénario navigateur facultatif est disponible avec Playwright et Chromium :
 dépendances. Il faut un navigateur installé (ou préciser CHROMIUM_PATH).
 Ce scénario ne remplace pas un test sur les téléphones physiques.
 
+## Activer le micro local (facultatif)
+
+Arrêter l'ancien serveur avec Ctrl+C. Depuis la copie de test :
+
+```bash
+git pull --ff-only
+bash table/start_voice.sh
+```
+
+Le script crée un environnement Python isolé, installe Faster-Whisper si
+nécessaire, initialise un certificat HTTPS privé et démarre la même table
+sur le port 8766. Au premier lancement, le modèle Whisper small multilingue
+est téléchargé. Ensuite, le traitement reste local. CPU INT8 par défaut pour
+ne pas occuper le GPU utilisé par AvatarFactory. Aucun enregistrement audio
+n'est écrit dans la base ni envoyé à un service externe. Les fichiers de la
+campagne ne sont pas modifiés.
+
+### Unique manipulation de sécurité
+
+Pour autoriser le micro d'un téléphone, son navigateur doit reconnaître le
+certificat HTTPS. Le serveur affiche le chemin du certificat d'autorité public :
+
+`~/.local/share/jdr-table/tls/JDR-local.crt`
+
+Transférer seulement ce fichier sur le téléphone, par USB ou par un moyen
+de transfert de confiance. Dans les paramètres Android, rechercher
+« Installer un certificat » puis choisir « Certificat d'autorité de
+certification / CA » et ce fichier; le chemin exact varie selon Android
+et MIUI. Sur le PC, importer également ce certificat dans les autorités
+du navigateur utilisé pour consulter la table. Le certificat doit provenir
+de ton PC et seulement de lui. **Ne jamais partager ca.key** ni les liens
+privés. Retirer cette autorité de confiance des appareils si le projet est
+abandonné. Cette autorité est réutilisée lors des prochains démarrages, y
+compris si l'adresse IP du PC change; le certificat serveur est régénéré.
+
+Ouvrir les nouveaux liens HTTPS. Sur la fiche, appuyer sur « Dicter »,
+autoriser le micro, parler puis appuyer sur « Arrêter ». Après transcription,
+le texte est ajouté au brouillon. Relire, corriger, valider. La durée est
+limitée à 30 secondes par enregistrement. La transcription ne valide jamais
+automatiquement l'action. Si le tour change, le résultat retardé est ignoré.
+
+Si le PC possède plusieurs interfaces, choisir son adresse Wi-Fi avec
+`bash table/start_voice.sh --lan-ip 192.168.X.Y`. Utiliser une adresse privée
+réelle du PC, pas une adresse inventée. Pour un port différent, ajouter
+`--port 8767`. N'ouvrir aucun port sur la box. Le service reste strictement
+réservé au réseau familial.
+
+Le mode sans micro fonctionne toujours avec `python3 table/server.py --demo
+--host 0.0.0.0 --port 8766`. La dictée ne suppose aucun service vocal distant.
+Le mode GPU (facultatif) demande des bibliothèques CUDA/cuDNN compatibles,
+et peut être testé ultérieurement avec `--voice-device cuda`.
+
+Les tests HTTPS de la dictée utilisent un moteur factice et vérifient que
+les autres joueurs peuvent continuer pendant la transcription. La précision,
+la latence et la compatibilité des micros doivent être mesurées sur le PC
+et les téléphones.
+
 ## Ce qui n'est pas encore actif
 
-- Le micro est affiché mais désactivé : pas de SpeechRecognition navigateur
-  susceptible de transmettre la voix à un service distant. La prochaine étape
-  est la transcription sur le PC, puis HTTPS privé pour les microphones mobiles.
-- Les suggestions du banc sont fixes; les suivantes sont saisies par le MJ.
-- Le calcul des jets, la résolution, la narration, les voix, les sons et les
-  mises à jour de la mémoire ne sont pas encore raccordés.
+- Suggestions IA (les propositions du banc sont fixes; les suivantes sont
+  saisies par le MJ).
+- Calcul des jets, résolution, narration, voix de synthèse, sons et mémoire.
 
 ## Future interface du moteur MJ
 
 Routes authentifiées par code Bearer :
 GET /api/state, POST /api/round, POST /api/action, POST /api/collect.
+POST /api/transcribe reçoit un enregistrement audio (HTTPS uniquement) et
+renvoie le texte au joueur sans valider l'action.
 
 Un seul lot après la validation de tous les joueurs : le futur adaptateur
 serveur transmettra les données utiles au moteur MJ à distance ou local. Les
