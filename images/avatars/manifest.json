@@ -162,177 +162,179 @@
     }
   },
   "lou": {
-    "libre-D__libre-G": {
+    "arbalete-2m": {
       "status": "validated",
-      "path": "images/avatars/production/lou/normal/lou-revision-20261223-195414-63aed81a-libre-d__libre-g.png",
-      "configuration_visuelle": "libre-D__libre-G",
-      "campagne": "lou-revision-20261223-195414-63aed81a",
+      "path": "images/avatars/production/lou/normal/lou-20270102-114620-195ea7ce-arbalete-2m.png",
+      "configuration_visuelle": "arbalete-2m",
+      "campagne": "lou-20270102-114620-195ea7ce",
       "variantes": {
         "blesse": {
-          "path": "images/avatars/production/lou/blesse/lou-revision-20261223-195414-63aed81a-libre-d__libre-g.png",
-          "source_sha256": "29c449ef7721d39f2553f4ff595ef61ad9fd85c3def101f2bbf1d326c599c9c0"
+          "path": "images/avatars/production/lou/blesse/lou-20270102-114620-195ea7ce-arbalete-2m.png",
+          "source_sha256": "5e122b210040091d4c5924a3f7ca031a0ed214ea0792ea615d7589fd0c9d1ffc"
         },
         "tres-blesse": {
-          "path": "images/avatars/production/lou/tres-blesse/lou-revision-20261223-195414-63aed81a-libre-d__libre-g.png",
-          "source_sha256": "29c449ef7721d39f2553f4ff595ef61ad9fd85c3def101f2bbf1d326c599c9c0"
+          "path": "images/avatars/production/lou/tres-blesse/lou-20270102-114620-195ea7ce-arbalete-2m.png",
+          "source_sha256": "5e122b210040091d4c5924a3f7ca031a0ed214ea0792ea615d7589fd0c9d1ffc"
         }
       }
     },
     "arc-court-2m": {
       "status": "validated",
-      "path": "images/avatars/production/lou/normal/arc-court-2m.png",
+      "path": "images/avatars/production/lou/normal/lou-20270102-114620-195ea7ce-arc-court-2m.png",
+      "configuration_visuelle": "arc-court-2m",
+      "campagne": "lou-20270102-114620-195ea7ce",
       "variantes": {
         "blesse": {
-          "path": "images/avatars/production/lou/blesse/arc-court-2m.png",
-          "source_sha256": "89edd0ba9fa5dbe62770848854d350796dab1f015607779ff256ee56bf3d69b6"
+          "path": "images/avatars/production/lou/blesse/lou-20270102-114620-195ea7ce-arc-court-2m.png",
+          "source_sha256": "5e2fb989718c2898b509a1cc60cf9d99c70fbb8b74d8eea4fab6b554b7aee482"
         },
         "tres-blesse": {
-          "path": "images/avatars/production/lou/tres-blesse/arc-court-2m.png",
-          "source_sha256": "89edd0ba9fa5dbe62770848854d350796dab1f015607779ff256ee56bf3d69b6"
-        }
-      }
-    },
-    "libre-D__torche-G": {
-      "status": "validated",
-      "path": "images/avatars/production/lou/normal/lou-extension-20261222-180133-e7ebef32-torche-d__libre-g.png",
-      "configuration_visuelle": "torche-D__libre-G",
-      "campagne": "lou-extension-20261222-180133-e7ebef32",
-      "variantes": {
-        "blesse": {
-          "path": "images/avatars/production/lou/blesse/lou-extension-20261222-180133-e7ebef32-torche-d__libre-g.png",
-          "source_sha256": "4d61ccfb9bc52cf7aa7ea25fe355e69f8605f449724e573956cd3c24ebbb886e"
-        },
-        "tres-blesse": {
-          "path": "images/avatars/production/lou/tres-blesse/lou-extension-20261222-180133-e7ebef32-torche-d__libre-g.png",
-          "source_sha256": "4d61ccfb9bc52cf7aa7ea25fe355e69f8605f449724e573956cd3c24ebbb886e"
-        }
-      }
-    },
-    "torche-D__libre-G": {
-      "status": "validated",
-      "path": "images/avatars/production/lou/normal/lou-extension-20261222-180133-e7ebef32-torche-d__libre-g.png",
-      "configuration_visuelle": "torche-D__libre-G",
-      "campagne": "lou-extension-20261222-180133-e7ebef32",
-      "variantes": {
-        "blesse": {
-          "path": "images/avatars/production/lou/blesse/lou-extension-20261222-180133-e7ebef32-torche-d__libre-g.png",
-          "source_sha256": "4d61ccfb9bc52cf7aa7ea25fe355e69f8605f449724e573956cd3c24ebbb886e"
-        },
-        "tres-blesse": {
-          "path": "images/avatars/production/lou/tres-blesse/lou-extension-20261222-180133-e7ebef32-torche-d__libre-g.png",
-          "source_sha256": "4d61ccfb9bc52cf7aa7ea25fe355e69f8605f449724e573956cd3c24ebbb886e"
-        }
-      }
-    },
-    "arbalete-2m": {
-      "status": "validated",
-      "path": "images/avatars/production/lou/normal/lou-extension-20261223-184048-26ceb611-arbalete-2m.png",
-      "configuration_visuelle": "arbalete-2m",
-      "campagne": "lou-extension-20261223-184048-26ceb611",
-      "variantes": {
-        "blesse": {
-          "path": "images/avatars/production/lou/blesse/lou-extension-20261223-184048-26ceb611-arbalete-2m.png",
-          "source_sha256": "7fde915a3ef83d765b51a38ac2a7844ffc5e706a29595cf7b542215909aef8cf"
-        },
-        "tres-blesse": {
-          "path": "images/avatars/production/lou/tres-blesse/lou-extension-20261223-184048-26ceb611-arbalete-2m.png",
-          "source_sha256": "7fde915a3ef83d765b51a38ac2a7844ffc5e706a29595cf7b542215909aef8cf"
-        }
-      }
-    },
-    "lanterne-D__libre-G": {
-      "status": "validated",
-      "path": "images/avatars/production/lou/normal/lou-extension-20261223-191252-f8082ef0-lanterne-d__libre-g.png",
-      "configuration_visuelle": "lanterne-D__libre-G",
-      "campagne": "lou-extension-20261223-191252-f8082ef0",
-      "variantes": {
-        "blesse": {
-          "path": "images/avatars/production/lou/blesse/lou-extension-20261223-191252-f8082ef0-lanterne-d__libre-g.png",
-          "source_sha256": "a6924d82883300fb313b501f655ba9e273da083071e951a5c767c872e744ea57"
-        },
-        "tres-blesse": {
-          "path": "images/avatars/production/lou/tres-blesse/lou-extension-20261223-191252-f8082ef0-lanterne-d__libre-g.png",
-          "source_sha256": "a6924d82883300fb313b501f655ba9e273da083071e951a5c767c872e744ea57"
-        }
-      }
-    },
-    "libre-D__lanterne-G": {
-      "status": "validated",
-      "path": "images/avatars/production/lou/normal/lou-extension-20261223-191252-f8082ef0-lanterne-d__libre-g.png",
-      "configuration_visuelle": "lanterne-D__libre-G",
-      "campagne": "lou-extension-20261223-191252-f8082ef0",
-      "variantes": {
-        "blesse": {
-          "path": "images/avatars/production/lou/blesse/lou-extension-20261223-191252-f8082ef0-lanterne-d__libre-g.png",
-          "source_sha256": "a6924d82883300fb313b501f655ba9e273da083071e951a5c767c872e744ea57"
-        },
-        "tres-blesse": {
-          "path": "images/avatars/production/lou/tres-blesse/lou-extension-20261223-191252-f8082ef0-lanterne-d__libre-g.png",
-          "source_sha256": "a6924d82883300fb313b501f655ba9e273da083071e951a5c767c872e744ea57"
-        }
-      }
-    },
-    "libre-D__sarbacane-G": {
-      "status": "validated",
-      "path": "images/avatars/production/lou/normal/lou-extension-20261223-192837-e3115474-sarbacane-d__libre-g.png",
-      "configuration_visuelle": "sarbacane-D__libre-G",
-      "campagne": "lou-extension-20261223-192837-e3115474",
-      "variantes": {
-        "blesse": {
-          "path": "images/avatars/production/lou/blesse/lou-extension-20261223-192837-e3115474-sarbacane-d__libre-g.png",
-          "source_sha256": "93a2be8106fd385180c17dba26fb025b3c174644bf83b66882ad4d7e76a1079d"
-        },
-        "tres-blesse": {
-          "path": "images/avatars/production/lou/tres-blesse/lou-extension-20261223-192837-e3115474-sarbacane-d__libre-g.png",
-          "source_sha256": "93a2be8106fd385180c17dba26fb025b3c174644bf83b66882ad4d7e76a1079d"
-        }
-      }
-    },
-    "sarbacane-D__libre-G": {
-      "status": "validated",
-      "path": "images/avatars/production/lou/normal/lou-extension-20261223-192837-e3115474-sarbacane-d__libre-g.png",
-      "configuration_visuelle": "sarbacane-D__libre-G",
-      "campagne": "lou-extension-20261223-192837-e3115474",
-      "variantes": {
-        "blesse": {
-          "path": "images/avatars/production/lou/blesse/lou-extension-20261223-192837-e3115474-sarbacane-d__libre-g.png",
-          "source_sha256": "93a2be8106fd385180c17dba26fb025b3c174644bf83b66882ad4d7e76a1079d"
-        },
-        "tres-blesse": {
-          "path": "images/avatars/production/lou/tres-blesse/lou-extension-20261223-192837-e3115474-sarbacane-d__libre-g.png",
-          "source_sha256": "93a2be8106fd385180c17dba26fb025b3c174644bf83b66882ad4d7e76a1079d"
+          "path": "images/avatars/production/lou/tres-blesse/lou-20270102-114620-195ea7ce-arc-court-2m.png",
+          "source_sha256": "5e2fb989718c2898b509a1cc60cf9d99c70fbb8b74d8eea4fab6b554b7aee482"
         }
       }
     },
     "dague-D__libre-G": {
       "status": "validated",
-      "path": "images/avatars/production/lou/normal/lou-revision-20261230-180235-2e75346d-dague-d__libre-g.png",
+      "path": "images/avatars/production/lou/normal/lou-20270102-114620-195ea7ce-dague-d__libre-g.png",
       "configuration_visuelle": "dague-D__libre-G",
-      "campagne": "lou-revision-20261230-180235-2e75346d",
+      "campagne": "lou-20270102-114620-195ea7ce",
       "variantes": {
         "blesse": {
-          "path": "images/avatars/production/lou/blesse/lou-revision-20261230-180235-2e75346d-dague-d__libre-g.png",
-          "source_sha256": "86af5499e89ef89ccee587e68f3e7c0d8ff1a4b6d319427f043a4289aea076b0"
+          "path": "images/avatars/production/lou/blesse/lou-20270102-114620-195ea7ce-dague-d__libre-g.png",
+          "source_sha256": "69dea0e8ec48bc4e3f08a65f365c8c4c32fca9a588d748f456b24c6a7950b04a"
         },
         "tres-blesse": {
-          "path": "images/avatars/production/lou/tres-blesse/lou-revision-20261230-180235-2e75346d-dague-d__libre-g.png",
-          "source_sha256": "86af5499e89ef89ccee587e68f3e7c0d8ff1a4b6d319427f043a4289aea076b0"
+          "path": "images/avatars/production/lou/tres-blesse/lou-20270102-114620-195ea7ce-dague-d__libre-g.png",
+          "source_sha256": "69dea0e8ec48bc4e3f08a65f365c8c4c32fca9a588d748f456b24c6a7950b04a"
+        }
+      }
+    },
+    "lanterne-D__libre-G": {
+      "status": "validated",
+      "path": "images/avatars/production/lou/normal/lou-20270102-114620-195ea7ce-lanterne-d__libre-g.png",
+      "configuration_visuelle": "lanterne-D__libre-G",
+      "campagne": "lou-20270102-114620-195ea7ce",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/lou/blesse/lou-20270102-114620-195ea7ce-lanterne-d__libre-g.png",
+          "source_sha256": "45068850fa2454d4cb55211fd17cea4a8d33c9e258bdca9a09a2972a25ee9741"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/lou/tres-blesse/lou-20270102-114620-195ea7ce-lanterne-d__libre-g.png",
+          "source_sha256": "45068850fa2454d4cb55211fd17cea4a8d33c9e258bdca9a09a2972a25ee9741"
         }
       }
     },
     "libre-D__dague-G": {
       "status": "validated",
-      "path": "images/avatars/production/lou/normal/lou-revision-20261230-180235-2e75346d-dague-d__libre-g.png",
+      "path": "images/avatars/production/lou/normal/lou-20270102-114620-195ea7ce-dague-d__libre-g.png",
       "configuration_visuelle": "dague-D__libre-G",
-      "campagne": "lou-revision-20261230-180235-2e75346d",
+      "campagne": "lou-20270102-114620-195ea7ce",
       "variantes": {
         "blesse": {
-          "path": "images/avatars/production/lou/blesse/lou-revision-20261230-180235-2e75346d-dague-d__libre-g.png",
-          "source_sha256": "86af5499e89ef89ccee587e68f3e7c0d8ff1a4b6d319427f043a4289aea076b0"
+          "path": "images/avatars/production/lou/blesse/lou-20270102-114620-195ea7ce-dague-d__libre-g.png",
+          "source_sha256": "69dea0e8ec48bc4e3f08a65f365c8c4c32fca9a588d748f456b24c6a7950b04a"
         },
         "tres-blesse": {
-          "path": "images/avatars/production/lou/tres-blesse/lou-revision-20261230-180235-2e75346d-dague-d__libre-g.png",
-          "source_sha256": "86af5499e89ef89ccee587e68f3e7c0d8ff1a4b6d319427f043a4289aea076b0"
+          "path": "images/avatars/production/lou/tres-blesse/lou-20270102-114620-195ea7ce-dague-d__libre-g.png",
+          "source_sha256": "69dea0e8ec48bc4e3f08a65f365c8c4c32fca9a588d748f456b24c6a7950b04a"
+        }
+      }
+    },
+    "libre-D__lanterne-G": {
+      "status": "validated",
+      "path": "images/avatars/production/lou/normal/lou-20270102-114620-195ea7ce-lanterne-d__libre-g.png",
+      "configuration_visuelle": "lanterne-D__libre-G",
+      "campagne": "lou-20270102-114620-195ea7ce",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/lou/blesse/lou-20270102-114620-195ea7ce-lanterne-d__libre-g.png",
+          "source_sha256": "45068850fa2454d4cb55211fd17cea4a8d33c9e258bdca9a09a2972a25ee9741"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/lou/tres-blesse/lou-20270102-114620-195ea7ce-lanterne-d__libre-g.png",
+          "source_sha256": "45068850fa2454d4cb55211fd17cea4a8d33c9e258bdca9a09a2972a25ee9741"
+        }
+      }
+    },
+    "libre-D__libre-G": {
+      "status": "validated",
+      "path": "images/avatars/production/lou/normal/lou-20270102-114620-195ea7ce-libre-d__libre-g.png",
+      "configuration_visuelle": "libre-D__libre-G",
+      "campagne": "lou-20270102-114620-195ea7ce",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/lou/blesse/lou-20270102-114620-195ea7ce-libre-d__libre-g.png",
+          "source_sha256": "582a8291033171f4a4911ebb084a4df2bce1e62c3a014536c9aad916ce072341"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/lou/tres-blesse/lou-20270102-114620-195ea7ce-libre-d__libre-g.png",
+          "source_sha256": "582a8291033171f4a4911ebb084a4df2bce1e62c3a014536c9aad916ce072341"
+        }
+      }
+    },
+    "libre-D__sarbacane-G": {
+      "status": "validated",
+      "path": "images/avatars/production/lou/normal/lou-20270102-114620-195ea7ce-libre-d__sarbacane-g.png",
+      "configuration_visuelle": "libre-D__sarbacane-G",
+      "campagne": "lou-20270102-114620-195ea7ce",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/lou/blesse/lou-20270102-114620-195ea7ce-libre-d__sarbacane-g.png",
+          "source_sha256": "275b0f96dd981b1cce045c6a8932c70746bc37e966ec21818cd6a0ed942e69cf"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/lou/tres-blesse/lou-20270102-114620-195ea7ce-libre-d__sarbacane-g.png",
+          "source_sha256": "275b0f96dd981b1cce045c6a8932c70746bc37e966ec21818cd6a0ed942e69cf"
+        }
+      }
+    },
+    "libre-D__torche-G": {
+      "status": "validated",
+      "path": "images/avatars/production/lou/normal/lou-20270102-114620-195ea7ce-libre-d__torche-g.png",
+      "configuration_visuelle": "libre-D__torche-G",
+      "campagne": "lou-20270102-114620-195ea7ce",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/lou/blesse/lou-20270102-114620-195ea7ce-libre-d__torche-g.png",
+          "source_sha256": "0c4287fc2aabab4523e61bf57e1ccc4d57b6256adb0e46b72578127503325103"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/lou/tres-blesse/lou-20270102-114620-195ea7ce-libre-d__torche-g.png",
+          "source_sha256": "0c4287fc2aabab4523e61bf57e1ccc4d57b6256adb0e46b72578127503325103"
+        }
+      }
+    },
+    "sarbacane-D__libre-G": {
+      "status": "validated",
+      "path": "images/avatars/production/lou/normal/lou-20270102-114620-195ea7ce-libre-d__sarbacane-g.png",
+      "configuration_visuelle": "libre-D__sarbacane-G",
+      "campagne": "lou-20270102-114620-195ea7ce",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/lou/blesse/lou-20270102-114620-195ea7ce-libre-d__sarbacane-g.png",
+          "source_sha256": "275b0f96dd981b1cce045c6a8932c70746bc37e966ec21818cd6a0ed942e69cf"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/lou/tres-blesse/lou-20270102-114620-195ea7ce-libre-d__sarbacane-g.png",
+          "source_sha256": "275b0f96dd981b1cce045c6a8932c70746bc37e966ec21818cd6a0ed942e69cf"
+        }
+      }
+    },
+    "torche-D__libre-G": {
+      "status": "validated",
+      "path": "images/avatars/production/lou/normal/lou-20270102-114620-195ea7ce-libre-d__torche-g.png",
+      "configuration_visuelle": "libre-D__torche-G",
+      "campagne": "lou-20270102-114620-195ea7ce",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/lou/blesse/lou-20270102-114620-195ea7ce-libre-d__torche-g.png",
+          "source_sha256": "0c4287fc2aabab4523e61bf57e1ccc4d57b6256adb0e46b72578127503325103"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/lou/tres-blesse/lou-20270102-114620-195ea7ce-libre-d__torche-g.png",
+          "source_sha256": "0c4287fc2aabab4523e61bf57e1ccc4d57b6256adb0e46b72578127503325103"
         }
       }
     }
