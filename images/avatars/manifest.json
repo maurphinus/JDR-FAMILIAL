@@ -614,243 +614,243 @@
     }
   },
   "gabin": {
-    "libre-D__libre-G": {
-      "status": "validated",
-      "path": "images/avatars/production/gabin/normal/gabin-revision-20261228-195633-712edec1-libre-d__libre-g.png",
-      "configuration_visuelle": "libre-D__libre-G",
-      "campagne": "gabin-revision-20261228-195633-712edec1",
-      "variantes": {
-        "blesse": {
-          "path": "images/avatars/production/gabin/blesse/gabin-revision-20261228-195633-712edec1-libre-d__libre-g.png",
-          "source_sha256": "25bd1ada5265863fb58afc374fa8f49a2fd329841a4f31d2ed16712bbd45064a"
-        },
-        "tres-blesse": {
-          "path": "images/avatars/production/gabin/tres-blesse/gabin-revision-20261228-195633-712edec1-libre-d__libre-g.png",
-          "source_sha256": "25bd1ada5265863fb58afc374fa8f49a2fd329841a4f31d2ed16712bbd45064a"
-        }
-      }
-    },
-    "libre-D__marteau-renforce-G": {
-      "status": "validated",
-      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192902-1f195213-marteau-renforce-d__libre-g.png",
-      "configuration_visuelle": "marteau-renforce-D__libre-G",
-      "campagne": "gabin-extension-20261228-192902-1f195213",
-      "variantes": {
-        "blesse": {
-          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192902-1f195213-marteau-renforce-d__libre-g.png",
-          "source_sha256": "173d15170ce9eb2b4f0bbe2da6bfd7a8b663402b75988cce9e286d88039c14fd"
-        },
-        "tres-blesse": {
-          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192902-1f195213-marteau-renforce-d__libre-g.png",
-          "source_sha256": "173d15170ce9eb2b4f0bbe2da6bfd7a8b663402b75988cce9e286d88039c14fd"
-        }
-      }
-    },
-    "marteau-renforce-D__libre-G": {
-      "status": "validated",
-      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192902-1f195213-marteau-renforce-d__libre-g.png",
-      "configuration_visuelle": "marteau-renforce-D__libre-G",
-      "campagne": "gabin-extension-20261228-192902-1f195213",
-      "variantes": {
-        "blesse": {
-          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192902-1f195213-marteau-renforce-d__libre-g.png",
-          "source_sha256": "173d15170ce9eb2b4f0bbe2da6bfd7a8b663402b75988cce9e286d88039c14fd"
-        },
-        "tres-blesse": {
-          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192902-1f195213-marteau-renforce-d__libre-g.png",
-          "source_sha256": "173d15170ce9eb2b4f0bbe2da6bfd7a8b663402b75988cce9e286d88039c14fd"
-        }
-      }
-    },
-    "libre-D__torche-G": {
-      "status": "validated",
-      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192915-8e96921e-torche-d__libre-g.png",
-      "configuration_visuelle": "torche-D__libre-G",
-      "campagne": "gabin-extension-20261228-192915-8e96921e",
-      "variantes": {
-        "blesse": {
-          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192915-8e96921e-torche-d__libre-g.png",
-          "source_sha256": "320d4b9cb080b281244a9db7dac65c42a0689bfb83dc7e5b457cdd41b3037ebf"
-        },
-        "tres-blesse": {
-          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192915-8e96921e-torche-d__libre-g.png",
-          "source_sha256": "320d4b9cb080b281244a9db7dac65c42a0689bfb83dc7e5b457cdd41b3037ebf"
-        }
-      }
-    },
-    "torche-D__libre-G": {
-      "status": "validated",
-      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192915-8e96921e-torche-d__libre-g.png",
-      "configuration_visuelle": "torche-D__libre-G",
-      "campagne": "gabin-extension-20261228-192915-8e96921e",
-      "variantes": {
-        "blesse": {
-          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192915-8e96921e-torche-d__libre-g.png",
-          "source_sha256": "320d4b9cb080b281244a9db7dac65c42a0689bfb83dc7e5b457cdd41b3037ebf"
-        },
-        "tres-blesse": {
-          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192915-8e96921e-torche-d__libre-g.png",
-          "source_sha256": "320d4b9cb080b281244a9db7dac65c42a0689bfb83dc7e5b457cdd41b3037ebf"
-        }
-      }
-    },
     "arbalete-2m": {
       "status": "validated",
-      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192909-0faade2a-arbalete-2m.png",
+      "path": "images/avatars/production/gabin/normal/gabin-20270102-121143-59937f0b-arbalete-2m.png",
       "configuration_visuelle": "arbalete-2m",
-      "campagne": "gabin-extension-20261228-192909-0faade2a",
+      "campagne": "gabin-20270102-121143-59937f0b",
       "variantes": {
         "blesse": {
-          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192909-0faade2a-arbalete-2m.png",
-          "source_sha256": "42f5dc944c5218f2ef229fd4566376cbaa9afe5c6616cd1b5aafaad499036879"
+          "path": "images/avatars/production/gabin/blesse/gabin-20270102-121143-59937f0b-arbalete-2m.png",
+          "source_sha256": "75e3a90987836ec12983f78ed5a71a4ba8f55b5f82d511219e659bbbf4f42fd2"
         },
         "tres-blesse": {
-          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192909-0faade2a-arbalete-2m.png",
-          "source_sha256": "42f5dc944c5218f2ef229fd4566376cbaa9afe5c6616cd1b5aafaad499036879"
-        }
-      }
-    },
-    "bouclier-D__marteau-renforce-G": {
-      "status": "validated",
-      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192940-0cc2f25a-bouclier-d__marteau-renforce-g.png",
-      "configuration_visuelle": "bouclier-D__marteau-renforce-G",
-      "campagne": "gabin-extension-20261228-192940-0cc2f25a",
-      "variantes": {
-        "blesse": {
-          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192940-0cc2f25a-bouclier-d__marteau-renforce-g.png",
-          "source_sha256": "5e6215f46d26dc1d19eb52eba3bdc6e01c7c2456629ea9dd576250df8fa7533e"
-        },
-        "tres-blesse": {
-          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192940-0cc2f25a-bouclier-d__marteau-renforce-g.png",
-          "source_sha256": "5e6215f46d26dc1d19eb52eba3bdc6e01c7c2456629ea9dd576250df8fa7533e"
-        }
-      }
-    },
-    "marteau-renforce-D__bouclier-G": {
-      "status": "validated",
-      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192940-0cc2f25a-bouclier-d__marteau-renforce-g.png",
-      "configuration_visuelle": "bouclier-D__marteau-renforce-G",
-      "campagne": "gabin-extension-20261228-192940-0cc2f25a",
-      "variantes": {
-        "blesse": {
-          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192940-0cc2f25a-bouclier-d__marteau-renforce-g.png",
-          "source_sha256": "5e6215f46d26dc1d19eb52eba3bdc6e01c7c2456629ea9dd576250df8fa7533e"
-        },
-        "tres-blesse": {
-          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192940-0cc2f25a-bouclier-d__marteau-renforce-g.png",
-          "source_sha256": "5e6215f46d26dc1d19eb52eba3bdc6e01c7c2456629ea9dd576250df8fa7533e"
-        }
-      }
-    },
-    "dague-D__libre-G": {
-      "status": "validated",
-      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-200137-483f59ac-dague-d__libre-g.png",
-      "configuration_visuelle": "dague-D__libre-G",
-      "campagne": "gabin-extension-20261228-200137-483f59ac",
-      "variantes": {
-        "blesse": {
-          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-200137-483f59ac-dague-d__libre-g.png",
-          "source_sha256": "d74802fb99a3bcf7a8c7b56f7fb280604a969e001c37e45d61dfbf7b2f72e092"
-        },
-        "tres-blesse": {
-          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-200137-483f59ac-dague-d__libre-g.png",
-          "source_sha256": "d74802fb99a3bcf7a8c7b56f7fb280604a969e001c37e45d61dfbf7b2f72e092"
-        }
-      }
-    },
-    "libre-D__dague-G": {
-      "status": "validated",
-      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-200137-483f59ac-dague-d__libre-g.png",
-      "configuration_visuelle": "dague-D__libre-G",
-      "campagne": "gabin-extension-20261228-200137-483f59ac",
-      "variantes": {
-        "blesse": {
-          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-200137-483f59ac-dague-d__libre-g.png",
-          "source_sha256": "d74802fb99a3bcf7a8c7b56f7fb280604a969e001c37e45d61dfbf7b2f72e092"
-        },
-        "tres-blesse": {
-          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-200137-483f59ac-dague-d__libre-g.png",
-          "source_sha256": "d74802fb99a3bcf7a8c7b56f7fb280604a969e001c37e45d61dfbf7b2f72e092"
-        }
-      }
-    },
-    "lanterne-D__libre-G": {
-      "status": "validated",
-      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192920-6df0e431-lanterne-d__libre-g.png",
-      "configuration_visuelle": "lanterne-D__libre-G",
-      "campagne": "gabin-extension-20261228-192920-6df0e431",
-      "variantes": {
-        "blesse": {
-          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192920-6df0e431-lanterne-d__libre-g.png",
-          "source_sha256": "94d0da1f827326aac00809ea0036f4638efb9378187592fdce1cead812eb3dd3"
-        },
-        "tres-blesse": {
-          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192920-6df0e431-lanterne-d__libre-g.png",
-          "source_sha256": "94d0da1f827326aac00809ea0036f4638efb9378187592fdce1cead812eb3dd3"
-        }
-      }
-    },
-    "libre-D__lanterne-G": {
-      "status": "validated",
-      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192920-6df0e431-lanterne-d__libre-g.png",
-      "configuration_visuelle": "lanterne-D__libre-G",
-      "campagne": "gabin-extension-20261228-192920-6df0e431",
-      "variantes": {
-        "blesse": {
-          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192920-6df0e431-lanterne-d__libre-g.png",
-          "source_sha256": "94d0da1f827326aac00809ea0036f4638efb9378187592fdce1cead812eb3dd3"
-        },
-        "tres-blesse": {
-          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192920-6df0e431-lanterne-d__libre-g.png",
-          "source_sha256": "94d0da1f827326aac00809ea0036f4638efb9378187592fdce1cead812eb3dd3"
-        }
-      }
-    },
-    "hache-2m": {
-      "status": "validated",
-      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192924-2bada117-hache-2m.png",
-      "configuration_visuelle": "hache-2m",
-      "campagne": "gabin-extension-20261228-192924-2bada117",
-      "variantes": {
-        "blesse": {
-          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192924-2bada117-hache-2m.png",
-          "source_sha256": "b67856d8df444ab58b2ed2678852cf2740401028c0efdb05f101090ac16bc21f"
-        },
-        "tres-blesse": {
-          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192924-2bada117-hache-2m.png",
-          "source_sha256": "b67856d8df444ab58b2ed2678852cf2740401028c0efdb05f101090ac16bc21f"
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-20270102-121143-59937f0b-arbalete-2m.png",
+          "source_sha256": "75e3a90987836ec12983f78ed5a71a4ba8f55b5f82d511219e659bbbf4f42fd2"
         }
       }
     },
     "bouclier-D__epee-G": {
       "status": "validated",
-      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192933-e738fc79-bouclier-d__epee-g.png",
+      "path": "images/avatars/production/gabin/normal/gabin-20270102-121143-59937f0b-bouclier-d__epee-g.png",
       "configuration_visuelle": "bouclier-D__epee-G",
-      "campagne": "gabin-extension-20261228-192933-e738fc79",
+      "campagne": "gabin-20270102-121143-59937f0b",
       "variantes": {
         "blesse": {
-          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192933-e738fc79-bouclier-d__epee-g.png",
-          "source_sha256": "083bc9f723ff6597787a664bab8e818861b423119977b0f05500a18d20b35075"
+          "path": "images/avatars/production/gabin/blesse/gabin-20270102-121143-59937f0b-bouclier-d__epee-g.png",
+          "source_sha256": "df114814c4b91e23ef9158ee6dd498034031528d52d1ac7c0b67c2eac61fbf55"
         },
         "tres-blesse": {
-          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192933-e738fc79-bouclier-d__epee-g.png",
-          "source_sha256": "083bc9f723ff6597787a664bab8e818861b423119977b0f05500a18d20b35075"
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-20270102-121143-59937f0b-bouclier-d__epee-g.png",
+          "source_sha256": "df114814c4b91e23ef9158ee6dd498034031528d52d1ac7c0b67c2eac61fbf55"
+        }
+      }
+    },
+    "bouclier-D__marteau-renforce-G": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-20270102-121143-59937f0b-bouclier-d__marteau-renforce-g.png",
+      "configuration_visuelle": "bouclier-D__marteau-renforce-G",
+      "campagne": "gabin-20270102-121143-59937f0b",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-20270102-121143-59937f0b-bouclier-d__marteau-renforce-g.png",
+          "source_sha256": "13be8183e08272ecd49f627c39d303222f51425eb253a9ecd1d4fce3ec87489b"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-20270102-121143-59937f0b-bouclier-d__marteau-renforce-g.png",
+          "source_sha256": "13be8183e08272ecd49f627c39d303222f51425eb253a9ecd1d4fce3ec87489b"
+        }
+      }
+    },
+    "dague-D__libre-G": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-20270102-121143-59937f0b-dague-d__libre-g.png",
+      "configuration_visuelle": "dague-D__libre-G",
+      "campagne": "gabin-20270102-121143-59937f0b",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-20270102-121143-59937f0b-dague-d__libre-g.png",
+          "source_sha256": "e1fbb5c19ffa063b095ab66b6cf9987ac2365b13834bb2512fbb7846f70d2e38"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-20270102-121143-59937f0b-dague-d__libre-g.png",
+          "source_sha256": "e1fbb5c19ffa063b095ab66b6cf9987ac2365b13834bb2512fbb7846f70d2e38"
         }
       }
     },
     "epee-D__bouclier-G": {
       "status": "validated",
-      "path": "images/avatars/production/gabin/normal/gabin-extension-20261228-192933-e738fc79-bouclier-d__epee-g.png",
+      "path": "images/avatars/production/gabin/normal/gabin-20270102-121143-59937f0b-bouclier-d__epee-g.png",
       "configuration_visuelle": "bouclier-D__epee-G",
-      "campagne": "gabin-extension-20261228-192933-e738fc79",
+      "campagne": "gabin-20270102-121143-59937f0b",
       "variantes": {
         "blesse": {
-          "path": "images/avatars/production/gabin/blesse/gabin-extension-20261228-192933-e738fc79-bouclier-d__epee-g.png",
-          "source_sha256": "083bc9f723ff6597787a664bab8e818861b423119977b0f05500a18d20b35075"
+          "path": "images/avatars/production/gabin/blesse/gabin-20270102-121143-59937f0b-bouclier-d__epee-g.png",
+          "source_sha256": "df114814c4b91e23ef9158ee6dd498034031528d52d1ac7c0b67c2eac61fbf55"
         },
         "tres-blesse": {
-          "path": "images/avatars/production/gabin/tres-blesse/gabin-extension-20261228-192933-e738fc79-bouclier-d__epee-g.png",
-          "source_sha256": "083bc9f723ff6597787a664bab8e818861b423119977b0f05500a18d20b35075"
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-20270102-121143-59937f0b-bouclier-d__epee-g.png",
+          "source_sha256": "df114814c4b91e23ef9158ee6dd498034031528d52d1ac7c0b67c2eac61fbf55"
+        }
+      }
+    },
+    "hache-2m": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-20270102-121143-59937f0b-hache-2m.png",
+      "configuration_visuelle": "hache-2m",
+      "campagne": "gabin-20270102-121143-59937f0b",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-20270102-121143-59937f0b-hache-2m.png",
+          "source_sha256": "92b0a6d7aad22a67110bb264a78d3fd072275f1c90dac84f83575076e1d41705"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-20270102-121143-59937f0b-hache-2m.png",
+          "source_sha256": "92b0a6d7aad22a67110bb264a78d3fd072275f1c90dac84f83575076e1d41705"
+        }
+      }
+    },
+    "lanterne-D__libre-G": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-20270102-121143-59937f0b-lanterne-d__libre-g.png",
+      "configuration_visuelle": "lanterne-D__libre-G",
+      "campagne": "gabin-20270102-121143-59937f0b",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-20270102-121143-59937f0b-lanterne-d__libre-g.png",
+          "source_sha256": "08bb0ce6dc5930955f5afb2c01a3f10e032becf43a4cc848febb645f08b08450"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-20270102-121143-59937f0b-lanterne-d__libre-g.png",
+          "source_sha256": "08bb0ce6dc5930955f5afb2c01a3f10e032becf43a4cc848febb645f08b08450"
+        }
+      }
+    },
+    "libre-D__dague-G": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-20270102-121143-59937f0b-dague-d__libre-g.png",
+      "configuration_visuelle": "dague-D__libre-G",
+      "campagne": "gabin-20270102-121143-59937f0b",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-20270102-121143-59937f0b-dague-d__libre-g.png",
+          "source_sha256": "e1fbb5c19ffa063b095ab66b6cf9987ac2365b13834bb2512fbb7846f70d2e38"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-20270102-121143-59937f0b-dague-d__libre-g.png",
+          "source_sha256": "e1fbb5c19ffa063b095ab66b6cf9987ac2365b13834bb2512fbb7846f70d2e38"
+        }
+      }
+    },
+    "libre-D__lanterne-G": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-20270102-121143-59937f0b-lanterne-d__libre-g.png",
+      "configuration_visuelle": "lanterne-D__libre-G",
+      "campagne": "gabin-20270102-121143-59937f0b",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-20270102-121143-59937f0b-lanterne-d__libre-g.png",
+          "source_sha256": "08bb0ce6dc5930955f5afb2c01a3f10e032becf43a4cc848febb645f08b08450"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-20270102-121143-59937f0b-lanterne-d__libre-g.png",
+          "source_sha256": "08bb0ce6dc5930955f5afb2c01a3f10e032becf43a4cc848febb645f08b08450"
+        }
+      }
+    },
+    "libre-D__libre-G": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-20270102-121143-59937f0b-libre-d__libre-g.png",
+      "configuration_visuelle": "libre-D__libre-G",
+      "campagne": "gabin-20270102-121143-59937f0b",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-20270102-121143-59937f0b-libre-d__libre-g.png",
+          "source_sha256": "b6fee2ef47cd7623aded0ef0046826a867a628cc578266784d4050c3c30ad9f0"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-20270102-121143-59937f0b-libre-d__libre-g.png",
+          "source_sha256": "b6fee2ef47cd7623aded0ef0046826a867a628cc578266784d4050c3c30ad9f0"
+        }
+      }
+    },
+    "libre-D__marteau-renforce-G": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-20270102-121143-59937f0b-libre-d__marteau-renforce-g.png",
+      "configuration_visuelle": "libre-D__marteau-renforce-G",
+      "campagne": "gabin-20270102-121143-59937f0b",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-20270102-121143-59937f0b-libre-d__marteau-renforce-g.png",
+          "source_sha256": "d902733b8e8ea3ae35765f69b5beb2f75e93d41e7b17feee9bbb1a6ff60aec84"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-20270102-121143-59937f0b-libre-d__marteau-renforce-g.png",
+          "source_sha256": "d902733b8e8ea3ae35765f69b5beb2f75e93d41e7b17feee9bbb1a6ff60aec84"
+        }
+      }
+    },
+    "libre-D__torche-G": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-20270102-121143-59937f0b-libre-d__torche-g.png",
+      "configuration_visuelle": "libre-D__torche-G",
+      "campagne": "gabin-20270102-121143-59937f0b",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-20270102-121143-59937f0b-libre-d__torche-g.png",
+          "source_sha256": "f7c4cd1501dba56a5c2818e5a32220a450f237cad874500ab58ca59098dc177f"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-20270102-121143-59937f0b-libre-d__torche-g.png",
+          "source_sha256": "f7c4cd1501dba56a5c2818e5a32220a450f237cad874500ab58ca59098dc177f"
+        }
+      }
+    },
+    "marteau-renforce-D__bouclier-G": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-20270102-121143-59937f0b-bouclier-d__marteau-renforce-g.png",
+      "configuration_visuelle": "bouclier-D__marteau-renforce-G",
+      "campagne": "gabin-20270102-121143-59937f0b",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-20270102-121143-59937f0b-bouclier-d__marteau-renforce-g.png",
+          "source_sha256": "13be8183e08272ecd49f627c39d303222f51425eb253a9ecd1d4fce3ec87489b"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-20270102-121143-59937f0b-bouclier-d__marteau-renforce-g.png",
+          "source_sha256": "13be8183e08272ecd49f627c39d303222f51425eb253a9ecd1d4fce3ec87489b"
+        }
+      }
+    },
+    "marteau-renforce-D__libre-G": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-20270102-121143-59937f0b-libre-d__marteau-renforce-g.png",
+      "configuration_visuelle": "libre-D__marteau-renforce-G",
+      "campagne": "gabin-20270102-121143-59937f0b",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-20270102-121143-59937f0b-libre-d__marteau-renforce-g.png",
+          "source_sha256": "d902733b8e8ea3ae35765f69b5beb2f75e93d41e7b17feee9bbb1a6ff60aec84"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-20270102-121143-59937f0b-libre-d__marteau-renforce-g.png",
+          "source_sha256": "d902733b8e8ea3ae35765f69b5beb2f75e93d41e7b17feee9bbb1a6ff60aec84"
+        }
+      }
+    },
+    "torche-D__libre-G": {
+      "status": "validated",
+      "path": "images/avatars/production/gabin/normal/gabin-20270102-121143-59937f0b-libre-d__torche-g.png",
+      "configuration_visuelle": "libre-D__torche-G",
+      "campagne": "gabin-20270102-121143-59937f0b",
+      "variantes": {
+        "blesse": {
+          "path": "images/avatars/production/gabin/blesse/gabin-20270102-121143-59937f0b-libre-d__torche-g.png",
+          "source_sha256": "f7c4cd1501dba56a5c2818e5a32220a450f237cad874500ab58ca59098dc177f"
+        },
+        "tres-blesse": {
+          "path": "images/avatars/production/gabin/tres-blesse/gabin-20270102-121143-59937f0b-libre-d__torche-g.png",
+          "source_sha256": "f7c4cd1501dba56a5c2818e5a32220a450f237cad874500ab58ca59098dc177f"
         }
       }
     }
