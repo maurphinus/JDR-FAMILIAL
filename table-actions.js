@@ -19,6 +19,7 @@ if (supplied) {
   history.replaceState(null, "", location.pathname + location.search);
 }
 let state = null, currentRound = null, busy = false, polling = false, generation = 0;
+let voiceJob = null;
 const panel = document.createElement("section");
 panel.className = "section table-actions";
 panel.innerHTML = '<h3>' + (mj ? '🎲 Pupitre du maître du jeu' : '🎲 Mon action') + '</h3>' +
@@ -37,7 +38,8 @@ panel.innerHTML = '<h3>' + (mj ? '🎲 Pupitre du maître du jeu' : '🎲 Mon ac
     '<label>Position souhaitée<select data-position>' +
     Object.entries(positions).map(([v, n]) => '<option value="' + v + '">' + n + '</option>').join("") +
     '</select></label><div class="table-buttons"><button data-mic disabled>🎙️ Dicter</button><button data-submit>Valider mon action</button></div>' +
-    '<p class="muted">Micro local à raccorder. L’équipement coché et la position sont transmis avec l’action, comme intentions.</p>' +
+    '<p data-voice-status class="muted" role="status">Dictée locale non activée.</p>' +
+    '<p class="muted">L’équipement coché et la position sont transmis avec l’action, comme intentions.</p>' +
     '<section class="table-proposals"><h4>💡 Propositions d’action</h4><div data-proposals></div></section>') + '</div>';
 const q = s => panel.querySelector(s), qa = s => [...panel.querySelectorAll(s)];
 const status = s => q("[data-status]").textContent = s;
@@ -85,6 +87,102 @@ function saveDraft() {
   if (!currentRound) return;
   try { sessionStorage.setItem(draftKey(), JSON.stringify({text:q("#table-action-text").value, position:q("[data-position]").value})); } catch {}
 }
+function voiceActive() {
+  return state && state.phase === "open" && state.players.includes(who);
+}
+function voiceAvailable() {
+  return voiceActive() && state.voice && window.isSecureContext &&
+    typeof navigator.mediaDevices?.getUserMedia === "function" && typeof MediaRecorder !== "undefined";
+}
+function voiceMessage(message) { if (!mj) q("[data-voice-status]").textContent = message; }
+function updateVoice() {
+  if (mj) return;
+  const b = q("[data-mic]");
+  b.disabled = !voiceAvailable() || busy || (voiceJob && voiceJob.phase !== "recording");
+  b.textContent = voiceJob?.phase === "recording" ? "⏹ Arrêter" :
+    voiceJob?.phase === "sending" ? "Transcription…" :
+    voiceJob ? "Autorisation…" : "🎙️ Dicter";
+  q("[data-submit]").disabled = !voiceActive() || busy || !!voiceJob;
+}
+function releaseVoice(job) {
+  clearTimeout(job.timer);
+  if (job.stream) job.stream.getTracks().forEach(t => t.stop());
+}
+function cancelVoice() {
+  const job = voiceJob;
+  if (!job) return;
+  voiceJob = null;
+  job.controller?.abort();
+  if (job.recorder?.state === "recording") job.recorder.stop();
+  releaseVoice(job);
+  updateVoice();
+}
+function sameVoiceTurn(job) {
+  return job === voiceJob && voiceActive() && state.session === job.session &&
+    state.round === job.round && token === job.token;
+}
+async function uploadVoice(job) {
+  releaseVoice(job);
+  if (!sameVoiceTurn(job)) return;
+  job.phase = "sending";
+  updateVoice();
+  voiceMessage("Transcription locale en cours…");
+  const type = job.recorder.mimeType || job.chunks[0]?.type || "application/octet-stream";
+  const clip = new Blob(job.chunks, {type});
+  job.chunks = [];
+  try {
+    if (!clip.size) throw Error("Aucun son enregistré.");
+    if (clip.size > 3 * 1024 * 1024) throw Error("Enregistrement trop volumineux.");
+    job.controller = new AbortController();
+    const r = await fetch("./api/transcribe", {
+      method:"POST", headers:{"Authorization":"Bearer " + job.token,
+        "X-JDR-Session":job.session, "X-JDR-Round":String(job.round), "Content-Type":type},
+      body:clip, signal:job.controller.signal, cache:"no-store"
+    });
+    const data = await r.json();
+    if (!sameVoiceTurn(job)) return;
+    if (!r.ok || data.identity !== who) throw Error(data.error || "Erreur de transcription.");
+    if (data.text) {
+      const area = q("#table-action-text");
+      area.value = (area.value + (area.value.trim() ? " " : "") + data.text).trim().slice(0, 4000);
+      saveDraft();
+      voiceMessage("Relis le texte, puis valide ton action.");
+    } else voiceMessage("Aucune parole reconnue. Réessaie.");
+  } catch (e) {
+    if (sameVoiceTurn(job)) voiceMessage(e.message || "Transcription impossible.");
+  } finally {
+    if (job === voiceJob) { voiceJob = null; updateVoice(); }
+  }
+}
+async function startVoice() {
+  if (!voiceAvailable() || busy || voiceJob) return;
+  const job = {session:state.session, round:state.round, token, chunks:[], phase:"permission"};
+  voiceJob = job;
+  updateVoice();
+  voiceMessage("Autorise le microphone.");
+  try {
+    job.stream = await navigator.mediaDevices.getUserMedia({audio:true, video:false});
+    if (!sameVoiceTurn(job)) { releaseVoice(job); return; }
+    const recorder = new MediaRecorder(job.stream);
+    job.recorder = recorder;
+    recorder.ondataavailable = e => { if (e.data.size && sameVoiceTurn(job)) job.chunks.push(e.data); };
+    recorder.onstop = () => uploadVoice(job);
+    recorder.onerror = () => {
+      if (job === voiceJob) { cancelVoice(); voiceMessage("Erreur d’enregistrement."); }
+    };
+    recorder.start();
+    job.phase = "recording";
+    job.timer = setTimeout(() => { if (recorder.state === "recording") recorder.stop(); }, 30000);
+    updateVoice();
+    voiceMessage("Parle, puis appuie sur Arrêter. Maximum 30 secondes.");
+  } catch (e) {
+    releaseVoice(job);
+    if (job === voiceJob) {
+      voiceJob = null; updateVoice();
+      voiceMessage("Micro indisponible ou autorisation refusée.");
+    }
+  }
+}
 let proposalSignature = "";
 function render(s) {
   state = s;
@@ -103,12 +201,18 @@ function render(s) {
   } else {
     const area = q("#table-action-text");
     const active = s.phase === "open" && s.players.includes(who);
-    if (currentRound !== s.session + "-" + s.round) restoreDraft(s);
+    if (currentRound !== s.session + "-" + s.round) {
+      cancelVoice();
+      restoreDraft(s);
+      voiceMessage(s.voice ? (window.isSecureContext ? "Dictée locale : appuie sur le micro." :
+        "Ouvre le lien HTTPS pour utiliser le micro.") : "Dictée locale non activée.");
+    }
+    if (!active && voiceJob) { cancelVoice(); voiceMessage("Tour terminé."); }
     // Après clôture, afficher le texte effectivement collecté, pas un brouillon.
     if (!active && s.action) { area.value = s.action.text; q("[data-position]").value = s.action.position || ""; }
     area.disabled = !active;
     q("[data-position]").disabled = !active;
-    q("[data-submit]").disabled = !active || busy;
+    updateVoice();
     q("[data-submit]").textContent = s.action ? "Mettre à jour mon action" : "Valider mon action";
     const list = q("[data-proposals]");
     const signature = JSON.stringify([s.session, s.round, active, s.proposals]);
@@ -134,7 +238,7 @@ async function refresh() {
     const s = await api("state");
     if (g === generation) render(s);
   } catch (e) {
-    if (g === generation) { state = null; status(e.message); q("[data-live]").hidden = true; }
+    if (g === generation) { state = null; cancelVoice(); status(e.message); q("[data-live]").hidden = true; }
   } finally { polling = false; }
 }
 async function send(route, body) {
@@ -143,6 +247,7 @@ async function send(route, body) {
   const g = ++generation;
   if (mj) { q("[data-open]").disabled = true; q("[data-collect]").disabled = true; }
   else q("[data-submit]").disabled = true;
+  if (!mj) updateVoice();
   try {
     const s = await api(route, body);
     if (g === generation) { busy = false; render(s); }
@@ -151,6 +256,7 @@ async function send(route, body) {
   }
 }
 q("[data-login]").onclick = () => {
+  cancelVoice();
   generation++; busy = false; state = null; currentRound = null;
   q("[data-live]").hidden = true;
   token = q("[data-token]").value.trim();
@@ -159,6 +265,7 @@ q("[data-login]").onclick = () => {
   else status("Saisis ton code privé.");
 };
 q("[data-logout]").onclick = () => {
+  cancelVoice();
   generation++; busy = false; token = ""; state = null; currentRound = null;
   q("[data-token]").value = ""; q("[data-live]").hidden = true;
   q("[data-demo]").hidden = true;
@@ -180,8 +287,16 @@ if (mj) {
   const area = q("#table-action-text");
   area.oninput = saveDraft;
   q("[data-position]").onchange = saveDraft;
+  q("[data-mic]").onclick = () => {
+    if (voiceJob?.phase === "recording" && voiceJob.recorder.state === "recording") {
+      voiceJob.recorder.stop();
+      return;
+    }
+    startVoice();
+  };
+  window.addEventListener("pagehide", cancelVoice);
   q("[data-submit]").onclick = () => {
-    if (!state || !area.value.trim()) { status("Énonce ton action avant de valider."); return; }
+    if (!state || voiceJob || !area.value.trim()) { status("Énonce ton action avant de valider."); return; }
     const equip = equipPanel();
     send("action", {round:state.round, text:area.value, position:q("[data-position]").value,
       equipment:equip ? [...equip.querySelectorAll("[data-equip-name]:checked")].map(e => e.dataset.equipName) : []});
