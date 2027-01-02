@@ -130,33 +130,33 @@
     },
     "libre-D__torche-G": {
       "status": "validated",
-      "path": "images/avatars/production/ben/normal/ben-revision-20270101-172524-37611509-libre-d__torche-g.png",
+      "path": "images/avatars/production/ben/normal/ben-revision-20270102-140619-fe921e57-libre-d__torche-g.png",
       "configuration_visuelle": "libre-D__torche-G",
-      "campagne": "ben-revision-20270101-172524-37611509",
+      "campagne": "ben-revision-20270102-140619-fe921e57",
       "variantes": {
         "blesse": {
-          "path": "images/avatars/production/ben/blesse/ben-revision-20270101-172524-37611509-libre-d__torche-g.png",
-          "source_sha256": "8a1ee58b103e22dfc129b38b3069f6e166b553888b5ed8149b233b5116a4cae1"
+          "path": "images/avatars/production/ben/blesse/ben-revision-20270102-140619-fe921e57-libre-d__torche-g.png",
+          "source_sha256": "6e15d2ac44e2b24dc395a5ba0e4c27ef4e808aaca88e3ff7bb2a60cc3af85820"
         },
         "tres-blesse": {
-          "path": "images/avatars/production/ben/tres-blesse/ben-revision-20270101-172524-37611509-libre-d__torche-g.png",
-          "source_sha256": "8a1ee58b103e22dfc129b38b3069f6e166b553888b5ed8149b233b5116a4cae1"
+          "path": "images/avatars/production/ben/tres-blesse/ben-revision-20270102-140619-fe921e57-libre-d__torche-g.png",
+          "source_sha256": "6e15d2ac44e2b24dc395a5ba0e4c27ef4e808aaca88e3ff7bb2a60cc3af85820"
         }
       }
     },
     "torche-D__libre-G": {
       "status": "validated",
-      "path": "images/avatars/production/ben/normal/ben-revision-20270101-172524-37611509-libre-d__torche-g.png",
+      "path": "images/avatars/production/ben/normal/ben-revision-20270102-140619-fe921e57-libre-d__torche-g.png",
       "configuration_visuelle": "libre-D__torche-G",
-      "campagne": "ben-revision-20270101-172524-37611509",
+      "campagne": "ben-revision-20270102-140619-fe921e57",
       "variantes": {
         "blesse": {
-          "path": "images/avatars/production/ben/blesse/ben-revision-20270101-172524-37611509-libre-d__torche-g.png",
-          "source_sha256": "8a1ee58b103e22dfc129b38b3069f6e166b553888b5ed8149b233b5116a4cae1"
+          "path": "images/avatars/production/ben/blesse/ben-revision-20270102-140619-fe921e57-libre-d__torche-g.png",
+          "source_sha256": "6e15d2ac44e2b24dc395a5ba0e4c27ef4e808aaca88e3ff7bb2a60cc3af85820"
         },
         "tres-blesse": {
-          "path": "images/avatars/production/ben/tres-blesse/ben-revision-20270101-172524-37611509-libre-d__torche-g.png",
-          "source_sha256": "8a1ee58b103e22dfc129b38b3069f6e166b553888b5ed8149b233b5116a4cae1"
+          "path": "images/avatars/production/ben/tres-blesse/ben-revision-20270102-140619-fe921e57-libre-d__torche-g.png",
+          "source_sha256": "6e15d2ac44e2b24dc395a5ba0e4c27ef4e808aaca88e3ff7bb2a60cc3af85820"
         }
       }
     }
