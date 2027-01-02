@@ -5,6 +5,7 @@ import json
 import secrets
 import socket
 import sqlite3
+import ssl
 import tempfile
 import threading
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -15,6 +16,9 @@ ROOT = Path(__file__).resolve().parents[1]
 PLAYERS = ("lou", "gabin", "yaya", "ben")
 POSITIONS = ("", "avant", "arriere", "couvert", "contact", "distance")
 LOCK = threading.RLock()
+MAX_AUDIO = 3 * 1024 * 1024
+AUDIO_TYPES = {"audio/webm", "video/webm", "audio/ogg", "audio/mp4",
+               "audio/wav", "audio/x-wav", "application/octet-stream"}
 
 DEMO_ROUND = {
     "players": list(PLAYERS),
@@ -156,13 +160,64 @@ class Handler(SimpleHTTPRequestHandler):
                     result = self.server.table.state(who)
                 else:
                     return self.reply(404, {"error": "Route inconnue"})
-                self.reply(200, {"identity": who, **result})
+                self.reply(200, {"identity": who, **result,
+                                 "voice": getattr(self.server, "transcriber", None) is not None})
             except PermissionError:
                 self.reply(403, {"error": "Accès interdit"})
             except ValueError as exc:
                 self.reply(409, {"error": str(exc)})
             except TypeError:
                 self.reply(409, {"error": "Requête invalide"})
+
+    def transcribe(self):
+        transcriber = getattr(self.server, "transcriber", None)
+        if transcriber is None:
+            return self.reply(503, {"error": "Dictée locale non activée."})
+        if not isinstance(self.connection, ssl.SSLSocket):
+            return self.reply(403, {"error": "La dictée requiert une connexion HTTPS."})
+        with LOCK:
+            table = self.server.table
+            who = table.identity(self.headers.get("Authorization", "").removeprefix("Bearer "))
+            if who not in PLAYERS:
+                return self.reply(403 if who else 401, {"error": "Accès joueur requis."})
+            session = self.headers.get("X-JDR-Session")
+            turn = self.headers.get("X-JDR-Round")
+            def active():
+                d = table.data
+                return (d["session"] == session and str(d["round"]) == turn
+                        and d["phase"] == "open" and who in d["players"])
+            if not active():
+                return self.reply(409, {"error": "Ce tour n'est plus ouvert."})
+        if self.headers.get("Content-Type", "").split(";")[0] not in AUDIO_TYPES:
+            return self.reply(415, {"error": "Format audio non pris en charge."})
+        try:
+            size = int(self.headers.get("Content-Length", "0"))
+            if not 0 < size <= MAX_AUDIO:
+                raise ValueError()
+            self.connection.settimeout(30)
+            audio = self.rfile.read(size)
+            if len(audio) != size:
+                raise ValueError()
+        except (ValueError, OSError):
+            return self.reply(400, {"error": "Enregistrement vide, incomplet ou trop volumineux."})
+        with LOCK:
+            if not active():
+                return self.reply(409, {"error": "Ce tour n'est plus ouvert."})
+        # Aucune écriture audio ou modification de la table. Le décodage et
+        # l'inférence se font hors du verrou de jeu.
+        try:
+            result = transcriber.transcribe(audio)
+        except ValueError as exc:
+            return self.reply(400, {"error": str(exc)})
+        except Exception as exc:
+            print("Erreur dictée locale :", type(exc).__name__, flush=True)
+            return self.reply(500, {"error": "Transcription impossible sur le PC."})
+        finally:
+            del audio
+        with LOCK:
+            if not active():
+                return self.reply(409, {"error": "Tour terminé pendant la transcription."})
+            return self.reply(200, {"identity": who, "text": result})
 
     def static_allowed(self):
         path = unquote(urlsplit(self.path).path)
@@ -188,7 +243,10 @@ class Handler(SimpleHTTPRequestHandler):
         self.send_error(403)
 
     def do_POST(self):
-        return self.api(urlsplit(self.path).path, True)
+        route = urlsplit(self.path).path
+        if route == "/api/transcribe":
+            return self.transcribe()
+        return self.api(route, True)
 
 def local_address():
     # Une connexion UDP sans envoi de paquet indique l'adresse de l'interface
@@ -210,12 +268,28 @@ def run(args, db):
         with ThreadingHTTPServer((args.host, args.port), Handler) as server:
             server.table = table
             port = server.server_address[1]
-            address = local_address() if args.host == "0.0.0.0" else args.host
+            address = args.lan_ip or (local_address() if args.host == "0.0.0.0" else args.host)
+            scheme = "http"
+            if args.voice:
+                if __package__:
+                    from .local_tls import private_tls
+                    from .voice import LocalTranscriber
+                else:
+                    from local_tls import private_tls
+                    from voice import LocalTranscriber
+                context, certificate = private_tls(address)
+                print("Chargement de Whisper local (premier lancement : téléchargement du modèle)…", flush=True)
+                server.transcriber = LocalTranscriber(args.voice_model, args.voice_device)
+                server.socket = context.wrap_socket(server.socket, server_side=True)
+                scheme = "https"
+                print("Certificat public à importer une seule fois :", certificate, flush=True)
+                print("Ne jamais partager ca.key. Dictée locale activée.", flush=True)
             print("\n" + ("BANC D’ESSAI — partie fictive, aucun appel IA." if args.demo else "Table de jeu locale."), flush=True)
             print("Liens privés : transmettre uniquement celui de chaque joueur.", flush=True)
-            print(f"MJ sur le PC : http://127.0.0.1:{port}/?mj=1#code={table.data['tokens']['mj']}" if args.host in ("0.0.0.0", "127.0.0.1") else f"MJ : http://{address}:{port}/?mj=1#code={table.data['tokens']['mj']}", flush=True)
+            mj_address = "127.0.0.1" if args.host in ("0.0.0.0", "127.0.0.1") else address
+            print(f"MJ : {scheme}://{mj_address}:{port}/?mj=1#code={table.data['tokens']['mj']}", flush=True)
             for name in PLAYERS:
-                print(f"{name.capitalize()} : http://{address}:{port}/?perso={name}#code={table.data['tokens'][name]}", flush=True)
+                print(f"{name.capitalize()} : {scheme}://{address}:{port}/?perso={name}#code={table.data['tokens'][name]}", flush=True)
             print("Ctrl+C pour arrêter. Ne partage pas les liens sur Internet.", flush=True)
             try:
                 server.serve_forever()
@@ -228,6 +302,10 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", type=int, default=8765)
+    parser.add_argument("--voice", action="store_true", help="Dictée locale et HTTPS privé")
+    parser.add_argument("--voice-model", default="small")
+    parser.add_argument("--voice-device", choices=("cpu", "cuda"), default="cpu")
+    parser.add_argument("--lan-ip", help="IPv4 locale à afficher et certifier si la détection est incorrecte")
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--db", default=None)
     group.add_argument("--demo", action="store_true", help="Partie fictive temporaire, préremplie, sans API IA")
